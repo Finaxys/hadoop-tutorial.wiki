@@ -1,7 +1,7 @@
 # FAQ Big Data :
 
 ### Question: 
-Ambari ne fonctionne plus ( les services ne se lancent plus ) après de le formatage du namenode, pourquoi ?
+Ambari ne fonctionne plus ( les services ne se lancent plus ) après le formatage du namenode, pourquoi ?
 
 ### Réponse: 
 Le formatage du namenode est insuffisant, il faut aussi formater tous les composants déjà déployés et qui dépendent du namenode (datanodes, zookeeper et HBase) .
