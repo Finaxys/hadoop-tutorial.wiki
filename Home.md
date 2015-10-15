@@ -52,7 +52,7 @@ Après la commande :
 
      sudo rm -r /data01/hadoop/hdfs/data /data02/hadoop/hdfs/data
 
-     sudo rm -r /data01/hadoop/hbase/zookeeper/
+     sudo rm -r /data01/hadoop/zookeeper/
 
 3-Lancer les services de HDFS et Zookeeper à partir de Ambari (sans lancer HBase)
 
