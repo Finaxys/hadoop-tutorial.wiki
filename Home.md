@@ -1,4 +1,4 @@
-[FAQ Big Data]
+[[FAQ Hadoop](FAQ Hadoop)]
 
 # FAQ Big Data :
 
