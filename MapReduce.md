@@ -67,6 +67,7 @@ Reduce tasks don"t have the advantage of data locality: the input to a single re
 The figure just below illustrates the data flow with a single reduce task. The dotted box indicate nodes, the dotted arrows show data transfers on a node and the solid arrows show data transfers between nodes.
 
 ![](media/MR-single-reducer-data-flow.png)
+*MapReduce data flow with a single reduce task*
 
 
 The number of reduce tasks is not governed by the size of the input, but instead is specified independentely.  
@@ -75,4 +76,4 @@ When there multiple reducers, the map tasks partition their output, each creatin
 The data flow for the general case of multiple reduce tasks is illustraded by the figure just below.  
 
 ![](media/MR-multiple-reducers-data-flow.png)
-*Image caption*
+*MapReduce data flow with a multiple reduce tasks*
