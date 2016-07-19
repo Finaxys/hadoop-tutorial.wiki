@@ -56,7 +56,7 @@ First, some terminology :
 
 ### Map phase
 
-Hadoop does its best to run the map task on a node where the input data locally resides in HDFS, because it doesn't use valuable clsuter bandwidht. This is called *data locality optimization*.
+Hadoop does its best to run the map task on a node where the input data locally resides in HDFS, because it doesn't use valuable cluster bandwidht. This is called *data locality optimization*.
 
 Because map results are temporary, Map tasks write their output to the local disk, not to HDFS. If the node running the map task before the map output has been consumed by the reduce task, then Hadoop will automatically rerun the failed map task on another node.
 
@@ -70,10 +70,10 @@ The figure just below illustrates the data flow with a single reduce task. The d
 *MapReduce data flow with a single reduce task*
 
 
-The number of reduce tasks is not governed by the size of the input, but instead is specified independentely.  
+The number of reduce tasks is not governed by the size of the input, but instead is specified independently.  
 When there multiple reducers, the map tasks partition their output, each creating one partition for each reduce task. There can be many keys (and their associated values) in each partition, but the records for any given key are **all** in a single partition.
 
-The data flow for the general case of multiple reduce tasks is illustraded by the figure just below.  
+The data flow for the general case of multiple reduce tasks is illustrated by the figure just below.  
 
 ![](media/MR-multiple-reducers-data-flow.png)
 *MapReduce data flow with a multiple reduce tasks*
