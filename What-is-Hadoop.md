@@ -1,6 +1,6 @@
 ![](media/Apache_Hadoop_Elephant.jpg)
 
-## Hadoop presentation
+# Hadoop presentation
 
 **Apache Hadoop** is an open-source software framework for **distributed storage** and **distributed processing** of very large data sets on computer clusters built from [commodity hardware](https://en.wikipedia.org/wiki/Commodity_computing). All the modules in Hadoop are designed with a fundamental assumption that **hardware failures are common and should be automatically handled by the framework**.
 
@@ -15,7 +15,7 @@ The base Apache Hadoop framework is composed of the following modules:
 * Hadoop MapReduce – an implementation of the MapReduce programming model for large scale data processing.
 
 
-## Hadoop ecosystem
+# Hadoop ecosystem
 The term Hadoop has come to refer not just to the base modules above, but also to the ecosystem, or collection of additional software packages that can be installed on top of or alongside Hadoop.
 
 Here is a non exhaustive list:
