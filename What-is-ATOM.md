@@ -1,4 +1,4 @@
-How does [ATOM](http://atom.univ-lille1.fr/) work ?
+###How does [ATOM](http://atom.univ-lille1.fr/) work ?
 
 ATOM is a general environment for agent-based simulations of stock markets.
 This simulator is able to closely reproduce the behaviour of most order-driven markets and is more specifically tailored for the NYSE Euronext stock exchange.
