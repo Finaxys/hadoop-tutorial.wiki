@@ -1,1 +1,0 @@
-See the original article here : https://en.wikipedia.org/wiki/Apache_Hadoop
