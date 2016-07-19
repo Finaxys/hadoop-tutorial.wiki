@@ -14,14 +14,14 @@ The base Apache Hadoop framework is composed of the following modules:
 The term Hadoop has come to refer not just to the base modules above, but also to the ecosystem, or collection of additional software packages that can be installed on top of or alongside Hadoop.
 
 Here is a non exhaustive list : 
-* Apache Pig
-* Apache Hive
-* Apache HBase
-* Apache Phoenix
-* Apache Spark
-* Apache ZooKeeper
-* Cloudera Impala
-* Apache Flume
-* Apache Sqoop
-* Apache Oozie
-* Apache Storm
+* [Apache Pig](https://en.wikipedia.org/wiki/Pig_(programming_tool))
+* [Apache Hive](https://en.wikipedia.org/wiki/Apache_Hive)
+* [Apache HBase](https://en.wikipedia.org/wiki/Apache_HBase)
+* [Apache Phoenix](https://en.wikipedia.org/wiki/Apache_Phoenix)
+* [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark)
+* [Apache ZooKeeper](https://en.wikipedia.org/wiki/Apache_ZooKeeper)
+* [Cloudera Impala](https://en.wikipedia.org/wiki/Cloudera_Impala)
+* [Apache Flume](https://en.wikipedia.org/wiki/Apache_Flume)
+* [Apache Sqoop](https://en.wikipedia.org/wiki/Sqoop)
+* [Apache Oozie](https://en.wikipedia.org/wiki/Apache_Oozie)
+* [Apache Storm](https://en.wikipedia.org/wiki/Storm_(event_processor))
