@@ -1,4 +1,7 @@
-The simulation has many parameters that can be set in the `properties.txt` file :
+In this project, you can control a certain number of the simulation parameters.
+Those parameters are located at the project root, in the `properties.txt` file.
+
+Here is a list of each simulation parameter and its role :
 
 <table>
     <tr>
