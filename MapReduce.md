@@ -77,3 +77,10 @@ The data flow for the general case of multiple reduce tasks is illustraded by th
 
 ![](media/MR-multiple-reducers-data-flow.png)
 *MapReduce data flow with a multiple reduce tasks*
+
+
+
+Finally, it's also possible to have zero reduce tasks. This can be appropriated when the processing can be carried out entirely in parallel without the shuffle phase. In this case, the only off-node data transfert is when the map task write to HDFS (see figure just below).
+
+![](media/MR-zero-reducers-data-flow.png)
+*MapReduce data flow with a no reduce tasks*
