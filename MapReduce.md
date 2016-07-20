@@ -15,7 +15,7 @@ To take advantage of the parallel processing that Hadoop provides, we need to ex
 
 # Map then Reduce
 
-MapReduce works by breaking the processing into two phases: the map phase and the reduce phase. Each phase has **key-value pairs as input and output**, the types of which may be chosen by the programmer. The programmer also specifies two functions: the map function and the reduce function.
+MapReduce works by breaking the processing into two phases: the [map phase]((#map-phase)) and the [reduce phase](#reduce-phase). Each phase has **key-value pairs as input and output**, the types of which may be chosen by the programmer. The programmer also specifies two functions: the map function and the reduce function.
 
 The input for the map phase is the raw data. During this phase, we "extract" what we need from the data. The output, as said before, is a key-value pair of what we are interested in.  
 This output is processed by the MapReduce framework before being send to the reduce function. This processing sorts and groups the key-value pairs **by keys**.  
@@ -29,8 +29,7 @@ The reduce function (whose input must match the map function output) can now pro
 We clearly see here the different phases :
 
 * Far left we have the raw data we give to the map function
-* We then see that the map phase transforms a full incomprehensible line in a key-value pair
-	* Here, its years and temperatures
+* We then see that the map phase transforms a full incomprehensible line in a key-value pair (here, its years and temperatures)
 * The shuffle phase will group temperatures (values) by years (keys) and give this sorted data to the reduce function
 * Finally, the reduce function does its job - get the maximum temperature for each year in this example - and produce its output
 
