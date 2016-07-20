@@ -1,7 +1,7 @@
 This project purpose is to present how some of the most popular big data technologies work, but most importantely how they work together.
 
 
-We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data and store it locally, in [[HDFS]], [[HBase]], [[Kafka]], ... Then we will process this data with different frameworks such as [[MapReduce]], [[Spark]], ...
+We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data and store it locally, in [[HDFS]], [[HBase]], [[Kafka]], ... We will then process this data with different frameworks such as [[MapReduce]], [[Spark]], ...
 
 The dataset on which you'll be working will actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...).  
 One of the benefits of using ATOM is that it gives us [semistructured data](https://en.wikipedia.org/wiki/Semi-structured_data).
