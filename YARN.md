@@ -63,8 +63,8 @@ Its the job of the YARN scheduler to allocate ressource to application according
 Three schedulers are available in YARN:
 
 * The FIFO scheduler places applications in a queue and runs them in the order of submission (first in, first out). Requests for the first application in the queue are allocated first. Once its requests have been satisfied, the next application in the queue is served, and so on.
-* The Capacity scheduler has a separated dedicated queue that allows small jobs to start as soon as it is submitted, although this is at the cost of overall cluster utilization since the queue capacity is reserved for jobs in that queue. That means that large jobs finish later than when using the FIFO scheduler.
-* The Fair Scheduler. With this scheduler, there is no need to reserve a set amount of capacity, since it will dynamically balance ressources between all running jobs. Note that there is a lag between the time a umpteenth job starts and when it receives its fair share, since it has to wait for ressources to free up as containers used by other jobs complete. The Fair Scheduler allows both high cluster utilization and timely small job completion.
+* The [Capacity scheduler](https://hadoop.apache.org/docs/r2.7.2/hadoop-yarn/hadoop-yarn-site/CapacityScheduler.html) has a separated dedicated queue that allows small jobs to start as soon as it is submitted, although this is at the cost of overall cluster utilization since the queue capacity is reserved for jobs in that queue. That means that large jobs finish later than when using the FIFO scheduler.
+* The [Fair Scheduler](https://hadoop.apache.org/docs/r2.7.2/hadoop-yarn/hadoop-yarn-site/FairScheduler.html). With this scheduler, there is no need to reserve a set amount of capacity, since it will dynamically balance ressources between all running jobs. Note that there is a lag between the time a umpteenth job starts and when it receives its fair share, since it has to wait for ressources to free up as containers used by other jobs complete. The Fair Scheduler allows both high cluster utilization and timely small job completion.
 
 
 

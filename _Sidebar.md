@@ -12,7 +12,6 @@
 * [[MapReduce]]
 * [[HDFS]]
 * [[YARN]]
-* [[Hadoop I/O]]
 
 
 ## Hadoop-tutorial
