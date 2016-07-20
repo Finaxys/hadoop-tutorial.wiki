@@ -1,5 +1,5 @@
 * [Anatomy of a YARN Application Run](#anatomy-of-a-yarn-application-run)
-* [Scheduling in YARN - Quick Overview](scheduling-in-yarn---quick-overview)
+* [Scheduling in YARN - Quick Overview](#scheduling-in-yarn---quick-overview)
 
 Apache YARN (Yet Another Ressource Negotiator) is Hadoop's cluster ressource management system. It was introduced in Hadoop 2 to improve the MapReduce implementation **but it is general enough to support other distributed computing paradigms as well**.  
 
