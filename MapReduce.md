@@ -1,5 +1,15 @@
 To take advantage of the parallel processing that Hadoop provides, we need to express queries as MapReduce jobs. We will first see the basic theory from a local point of view before explaining how it works on a cluster of machine.
 
+[Map then Reduce](#map-then-reduce)
+* [Data flow in MapReduce](#Data-flow-in-MapReduce)
+* [Code example](#Code-example)  
+
+[Scale MapReduce jobs on a cluster](#Scale-MapReduce-jobs-on-a-cluster)
+* [Data flow](#Data-flow)
+    * [Map phase](#Map-phase)
+    * [Reduce phase](#reduce-phase)
+
+
 # Map then Reduce
 
 MapReduce works by breaking the processing into two phases: the map phase and the reduce phase. Each phase has **key-value pairs as input and output**, the types of which may be chosen by the programmer. The programmer also specifies two functions: the map function and the reduce function.
