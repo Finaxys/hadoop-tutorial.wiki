@@ -20,5 +20,8 @@
 * [[Avro]]
 * [[Parquet]]
 * [[Spark]]
+* [[ZooKeeper]]
 
-## Hadoop-tutorial
+## Hadoop-tutorial - under the hood
+
+## Hands On
