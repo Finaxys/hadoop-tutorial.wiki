@@ -1,7 +1,7 @@
 This project purpose is to present and learn about the basic features of Hadoop/HBase and [[MapReduce]] jobs and how it can be used with frameworks such as [[HBase]], [[Kafka]], [[Avro]], [[Spark]], ...
 
 
-In this tutorial, we will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data, store it in [[HDFS]] (Hadoop Distributed File System) and execute [[MapReduce]] jobs on this data. So the dataset on which you'll be working will actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...).
+In this tutorial, we will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data, store it in [[HDFS]] (Hadoop DistributedFile System) and execute [[MapReduce]] jobs on this data. So the dataset on which you'll be working will actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...).
 
 
 You'll see that there is different ways to generate and store the data, depending on which tools you choose to use in addition to Hadoop (HBase, Kafka, Avro, Spark, ...). This part is fully explained in the *Hadoop-tutorial under the hood* section.
