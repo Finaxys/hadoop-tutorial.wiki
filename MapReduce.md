@@ -24,6 +24,8 @@ We clearly see here the different phases :
 
 ### Code example
 
+[[TraceCount.java]]
+
 Here is a code example in Java : https://dzone.com/articles/hadoop-basics-creating.
 
 
