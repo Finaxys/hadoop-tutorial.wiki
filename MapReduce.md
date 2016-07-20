@@ -24,9 +24,8 @@ We clearly see here the different phases :
 
 ### Code example
 
-[[TraceCount.java]]
+Here is an java code example in the project : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
 
-Here is a code example in Java : https://dzone.com/articles/hadoop-basics-creating.
 
 
 
