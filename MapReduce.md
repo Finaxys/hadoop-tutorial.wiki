@@ -97,3 +97,9 @@ Finally, it's also possible to have zero reduce tasks. This can be appropriated 
 
 ![](media/MR-zero-reducers-data-flow.png)
 *MapReduce data flow with a no reduce tasks*
+
+
+
+
+---
+Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly). Copyright 2015 Tom White, 978-1-491-90163-2](http://shop.oreilly.com/product/0636920033448.do)
