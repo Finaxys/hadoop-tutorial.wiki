@@ -8,10 +8,17 @@
 
 
 ## Hadoop presentation
+#### Hadoop basics
 * [[What is Hadoop]]
 * [[MapReduce]]
 * [[HDFS]]
 * [[YARN]]
 
+#### Hadoop ecosystem
+* [[HBase]]
+* [[Kafka]]
+* [[Avro]]
+* [[Parquet]]
+* [[Spark]]
 
 ## Hadoop-tutorial
