@@ -37,7 +37,7 @@ We clearly see here the different phases :
 
 ### Code example
 
-Here is an java code example in the project : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
+Here is an java code example in the tutorial : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
 
 
 
