@@ -1,7 +1,6 @@
 * [Map then Reduce](#map-then-reduce)
     * [Data flow in MapReduce](#data-flow-in-mapreduce)
     * [Code example](#code-example)  
-
 * [Scale MapReduce jobs on a cluster](#scale-mapreduce-jobs-on-a-cluster)
     * [Some terminology](#some-terminology)
     * [Map phase](#map-phase)
