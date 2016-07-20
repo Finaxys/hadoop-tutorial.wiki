@@ -1,3 +1,4 @@
+**Table of Contents**
 * [HDFS: pros and cons](#hdfs-pros-and-cons)
 * [HDFS Concepts](#hdfs-concepts)  
     * [Blocks](#blocks)
