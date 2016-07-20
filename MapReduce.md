@@ -1,3 +1,4 @@
+**Table of Contents**
 * [Map then Reduce](#map-then-reduce)
     * [Data flow in MapReduce](#data-flow-in-mapreduce)
     * [Code example](#code-example)  
