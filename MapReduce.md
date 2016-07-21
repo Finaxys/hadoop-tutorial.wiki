@@ -3,16 +3,17 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
 ---
 
 **Table of Contents**
-* [Map then Reduce](#map-then-reduce)
-    * [Data flow in MapReduce](#data-flow-in-mapreduce)
-    * [Code example](#code-example)  
-* [Scale MapReduce jobs on a cluster](#scale-mapreduce-jobs-on-a-cluster)
-    * [Some terminology](#some-terminology)
-    * [Map phase](#map-phase)
-    * [Reduce phase](#reduce-phase) 
+* [Map then Reduce](map-then-reduce)
+* [Data flow in MapReduce](data-flow-in-mapreduce)
+	- [MapReduce data flow with a single reduce task](mapreduce-data-flow-with-a-single-reduce-task)
+	- [MapReduce data flow with multiple reduce tasks](mapreduce-data-flow-with-multiple-reduce-tasks)
+	- [MapReduce data flow with zero reduce task](mapreduce-data-flow-with-zero-reduce-task)
+* [MapReduce jobs on a real cluster](mapreduce-jobs-on-a-real-cluster)
+* [Some terminology](some-terminology)
+* [Code example](code-example)
 
-MapReduce takes advantage of the parallel processing that Hadoop provides. It splits a given process in smaller ones and distributes it to the cluster in order to run it in a parallel manner.
-  
+
+MapReduce takes advantage of the parallel processing that Hadoop provides. It splits a given process in smaller ones and distributes it to the cluster in order to run it in a parallel manner.  
 
 
 
@@ -29,6 +30,8 @@ Here is a summary diagram of a MapReduce job:
 
 Note that there can be one, several or none reduce tasks. You will find just below figures that represent data flow for this three options.
 
+
+
     
 # Data flow in MapReduce
 
@@ -43,9 +46,7 @@ Note that there can be one, several or none reduce tasks. You will find just bel
 
 
 
-# Code example
 
-Here is an java code example in the tutorial : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
 
 
 
@@ -58,4 +59,9 @@ Using Hadoop's resource management system ([[YARN]]), Hadoop can move the MapRed
 * A MapReduce *job* is a unit of work that the client wants to be performed. It consists on a input data, the MapReduce program and configuration information.
 * Hadoop runs the job by dividing it into *tasks*, of which there are two types: *map tasks* and *reduce tasks*. The tasks are scheduled using [[YARN]] and run on the nodes in the cluster. If a task fails, it will be automatically rescheduled to run on a different node.
 * Hadoop divides the input to a MapReduce job into fixed-size pieces called *input splits* or just *splits*. Hadoop creates one map task for each split, which runs the user-defined map function for each *record* in the split.
+
+
+# Code example
+
+Here is an java code example in the tutorial : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
 
