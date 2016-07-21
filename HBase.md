@@ -1,6 +1,15 @@
 ![](media/hbase_logo.png)
 
-# Quick introduction
+
+**Table of Contents**
+* [Quick Introduction](#quick-introduction)
+* [HBase Key Concepts](#hbase-key-concepts)
+* [Understanding With Figures](#understanding-with-figures)
+	* [HBase Physical Architecture](#hbase-physical-architecture)
+	* [HBase Logical Architecture](#hbase-logical-architecture)
+	* [HBase Logical Data Model](#hbase-logical-data-model)
+
+# Quick Introduction
 
 HBase is a distributed column-oriented database built on top of HDFS. HBase is the Hadoop application to use when you require real-time read/write random access to very large datasets.
 
@@ -38,15 +47,15 @@ HBase is built from the ground up to scale linearly just by adding nodes. HBase 
 * Tables are distributed on multiple regions in *HFiles*
 
 
-# Understanding with figures
+# Understanding With Figures
 
-## HBase physical architecture
+## HBase Physical Architecture
 ![](media/hbase-physical-architecture.png)
 
-## HBase logical architecture
+## HBase Logical Architecture
 ![](media/hbase-logical-architecture.png)
 
-## HBase logical data model
+## HBase Logical Data Model
 ![](media/hbase-logical-data-model.png)
 
 
