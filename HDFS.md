@@ -61,8 +61,9 @@ Only it knows the filesystem tree and metadata for all the files and directories
 Namenode and Datanodes in picture:
 ![](media/hadoop-namenode-datanodes-summary.png)
 
-The namenode is the single point of failure of the system: without it, the filesystem can't be used. Furthermore, if the namenode fails, all the data is lost because it would be impossible to reconstruc the files from the blocks stored as independant units in the datanodes. Know that Hadoop has mechanisms to make the namenode resilient to failure. And furthermore, there is (since Hadoop 2), what's called [HDFS High Availability](https://hadoop.apache.org/docs/r2.7.1/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html)
-Without the namenode, the filesystem cannot be used. In fact, if the machine running the namenode fails, all the files in the system would be lost since there would be no way of knowing how to reconstruct the files from the blocks on the datanodes. For this reason it's important to make the namenode resilient to failure, and Hadoop provides two mechanisms for this.
+The namenode is the single point of failure of the system: without it, the filesystem can't be used. Furthermore, if the namenode fails, all the data is lost because it would be impossible to reconstruc the files from the blocks stored as independant units in the datanodes.  
+Note that Hadoop has mechanisms to make the namenode resilient to failure.  
+And furthermore, there is (since Hadoop 2), what's called [HDFS High Availability](https://hadoop.apache.org/docs/r2.7.1/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html).
 
 
 
