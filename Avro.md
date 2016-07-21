@@ -15,8 +15,8 @@ Avro specifies an object container format for sequences of objects, similar to H
 
 #Further Reading
 
-* [AVRO Tutorial on TutorialsPoint](http://www.tutorialspoint.com/avro/)
 * [AVRO Official WebSite](http://avro.apache.org/)
+* [AVRO Tutorial on TutorialsPoint](http://www.tutorialspoint.com/avro/)
 
 
 ---
