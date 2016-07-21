@@ -18,22 +18,21 @@ Filesystems that manage the storage across a network of machines are called dist
 
 # HDFS: pros and cons
 
-**Pros:**
+**Use HDFS when:**
 
-* Very large files  
-* Streaming data access  
+* You have very large files to store  
+* You need streaming data access  
 HDFS implements the *write once, read many times* pattern. The latency to access a record is less important than the time needed to read the whole dataset.
-* Commodity Hardware  
+* You use a cluster of commodity hardware  
 Hadoop is designed to be resilient to hardware failure.
 
 
-**Cons:**
+**When not to use it:**
 
-* Low-latency data access  
-* List of small files  
+* If you need low-latency data access  
+* When you need to store lot of small files  
 In Hadoop, its the namenode that keep the filesystem metadata in memory. So as the number of files grows, the datanode's needed memory grows.
-* Multiple writers, arbitrary file modifications  
-* In HDFS, writes are always at the end of the file, in append-only fashion. And files can only be written by a single writer at the time.
+* When you need to have multiple writers, random file modifications
 
 
 
