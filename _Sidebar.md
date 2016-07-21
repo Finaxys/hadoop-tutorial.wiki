@@ -8,13 +8,13 @@
 
 
 ## Hadoop Presentation
-#### Hadoop basics
+#### Hadoop Basics
 * [[What is Hadoop]]
 * [[MapReduce]]
 * [[HDFS]]
 * [[YARN]]
 
-#### Hadoop ecosystem
+#### Hadoop Ecosystem
 * [[HBase]]
 * [[Kafka]]
 * [[Avro]]
@@ -23,7 +23,7 @@
 * [[ZooKeeper]]
 
 
-## Hadoop-tutorial - under the hood
+## **Hadoop-tutorial - Under the Hood**
 * [[Lorem Ipsum]]
 * [[Lorem Ipsum]]
 * [[Lorem Ipsum]]
