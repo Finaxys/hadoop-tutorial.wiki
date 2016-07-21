@@ -14,8 +14,7 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
     * [Anatomy of a File Read](#anatomy-of-a-file-read)
     * [Anatomy of a File Write](#anatomy-of-a-file-write)
 
-Filesystems that manage the storage across a network of machines are called distributed filesystems.  
-HDFS is the distributed filesystem that comes with Hadoop and it stands for Hadoop Distributed Filesystem.
+Filesystems that manage the storage across a network of machines are called distributed filesystems. HDFS is the distributed filesystem that comes with Hadoop and it stands for Hadoop Distributed Filesystem.
 
 # HDFS: pros and cons
 
