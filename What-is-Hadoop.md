@@ -1,5 +1,7 @@
 ![](media/Apache_Hadoop_Elephant.jpg)
 
+**We strongly encourage you to read [*Hadoop: The Definitive Guide*](http://shop.oreilly.com/product/0636920033448.do) to get a complete understanding of Hadoop**.
+
 ### [Go to the Official documentation for all informations and details](https://hadoop.apache.org/docs/r2.7.2/index.html)
 
 **Apache Hadoop** is an open-source software framework for **distributed storage** and **distributed processing** of very large data sets on computer clusters built from [commodity hardware](https://en.wikipedia.org/wiki/Commodity_computing). All the modules in Hadoop are designed with a fundamental assumption that **hardware failures are common and should be automatically handled by the framework**.
