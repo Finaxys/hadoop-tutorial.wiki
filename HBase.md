@@ -8,6 +8,10 @@
 	* [HBase Physical Architecture](#hbase-physical-architecture)
 	* [HBase Logical Architecture](#hbase-logical-architecture)
 	* [HBase Logical Data Model](#hbase-logical-data-model)
+* [Further Reading](#further-reading)
+	* [HBase Official Documentation](https://hbase.apache.org/book.html)
+	* [HBase Presentation and Tutorial by TutorialsPoint](http://www.tutorialspoint.com/hbase/)
+	* [HBase Presentation and Tutorial by HortonWorks](http://hortonworks.com/apache/hbase/)
 
 # Quick Introduction
 
@@ -59,7 +63,7 @@ HBase is built from the ground up to scale linearly just by adding nodes. HBase 
 ![](media/hbase-logical-data-model.png)
 
 
-# Further reading
+# Further Reading
 * [HBase Official Documentation](https://hbase.apache.org/book.html)
 * [HBase Presentation and Tutorial by TutorialsPoint](http://www.tutorialspoint.com/hbase/)
 * [HBase Presentation and Tutorial by HortonWorks](http://hortonworks.com/apache/hbase/)
