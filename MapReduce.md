@@ -3,14 +3,14 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
 ---
 
 **Table of Contents**
-* [Map then Reduce](map-then-reduce)
-* [Data flow in MapReduce](data-flow-in-mapreduce)
-	- [MapReduce data flow with a single reduce task](mapreduce-data-flow-with-a-single-reduce-task)
-	- [MapReduce data flow with multiple reduce tasks](mapreduce-data-flow-with-multiple-reduce-tasks)
-	- [MapReduce data flow with zero reduce task](mapreduce-data-flow-with-zero-reduce-task)
-* [MapReduce jobs on a real cluster](mapreduce-jobs-on-a-real-cluster)
-* [Some terminology](some-terminology)
-* [Code example](code-example)
+* [Map then Reduce](#map-then-reduce)
+* [Data flow in MapReduce](#data-flow-in-mapreduce)
+	- [MapReduce data flow with a single reduce task](#mapreduce-data-flow-with-a-single-reduce-task)
+	- [MapReduce data flow with multiple reduce tasks](#mapreduce-data-flow-with-multiple-reduce-tasks)
+	- [MapReduce data flow with zero reduce task](#mapreduce-data-flow-with-zero-reduce-task)
+* [MapReduce jobs on a real cluster](#mapreduce-jobs-on-a-real-cluster)
+* [Some terminology](#some-terminology)
+* [Code example](#code-example)
 
 
 MapReduce takes advantage of the parallel processing that Hadoop provides. It splits a given process in smaller ones and distributes it to the cluster in order to run it in a parallel manner.  
