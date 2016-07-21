@@ -78,16 +78,16 @@ The main ones that ship with Hadoop are described in the table below:
 
 | FileSystem  | URI scheme  | Java implementation <br/>(all under org.apache.hadoop)  | Description |
 |---|---|---|---|
-| Local  | `file`  | `fs.LocalFileSystem`  | A filesystem for a locally connected disk whith client-dise checksums. Use `RawLocalFileSystem` for a local filesystem with no checksums.  |
-| HDFS  | `hdfs`  | `hdfs.DistributedFileSystem`  | Hadoop's distributed filesystem. HDFS is designed to work efficiently in conjunction with MapReduce  |
-| WebHDFS  | `webhdfs`  | `hdfs.web.WebHdfsFileSystem`  | A filesystem providing authenticated read/write access to HDFS over HTTP.  |
-| Secure WebHDFS  | `swebhdfs`  | `hdfs.web.SWebHdfsFileSystem`  | The HTTPS version of WenHDFS  |
-| HAR  | `har`  |  `fs.HarFileSystem` | A filesystem layered on another filesystem for archiving files. Hadoop archives are used for packing lots of files in HDFS into a single archive file to reduce the namenode's memory usage. Use the `hadoop archive` command to create HAR files.  |
-| View  | `viewfs`  |  `viewfs.ViewFileSystem` | A client-side mount table for other Hadoop filesystems. Commonly used to create mount point for federated namenodes.  |
-| FTP  | `ftp`  |  `fs.ftp.FTPFileSystem` | A filesystem backed by an FTP server.  |
-| S3  | `s3a`  |  `fs.s3a.S3AFileSystem` | A filesystem backed by Amazon S3. Replaces the older s3n (S3 native) implementation.  |
-| Azure | `wasb`  |  `fs.azure.NativeAzureFileSystel` | A filesystem backed by Microsoft Azure  |
-| Swift  | `swift`  |  `fs.swift.snative.SwiftNativeFileSystem` | A filesystem backed by OpenStack Swift  |
+| Local  | `file` | A filesystem for a locally connected disk whith client-dise checksums. Use `RawLocalFileSystem` for a local filesystem with no checksums.  |
+| HDFS  | `hdfs` | Hadoop's distributed filesystem. HDFS is designed to work efficiently in conjunction with MapReduce  |
+| WebHDFS  | `webhdfs` | A filesystem providing authenticated read/write access to HDFS over HTTP.  |
+| Secure WebHDFS  | `swebhdfs` | The HTTPS version of WenHDFS  |
+| HAR  | `har` | A filesystem layered on another filesystem for archiving files. Hadoop archives are used for packing lots of files in HDFS into a single archive file to reduce the namenode's memory usage. Use the `hadoop archive` command to create HAR files.  |
+| View  | `viewfs` | A client-side mount table for other Hadoop filesystems. Commonly used to create mount point for federated namenodes.  |
+| FTP  | `ftp` | A filesystem backed by an FTP server.  |
+| S3  | `s3a` | A filesystem backed by Amazon S3. Replaces the older s3n (S3 native) implementation.  |
+| Azure | `wasb` | A filesystem backed by Microsoft Azure  |
+| Swift  | `swift` | A filesystem backed by OpenStack Swift  |
 
 
 Hadoop provides many interfaces to its filesystems, and it generally use the URI scheme to pick the correct filesystem instance to communicate with.  
