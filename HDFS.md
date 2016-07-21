@@ -19,6 +19,8 @@ HDFS is the distributed filesystem that comes with Hadoop and it stands for Hado
 
 # HDFS: pros and cons
 
+**Pros:**
+
 * Very large files  
 * Streaming data access  
 HDFS is built arround  the idea that the most efficient data processing pattern is a *write once, read many times* pattern. The time to read the whole dataset (for analysis, say) is more important than the latency in reading the first record
@@ -26,7 +28,7 @@ HDFS is built arround  the idea that the most efficient data processing pattern 
 Hadoop is designed to run on commodity hardware for which the chance of failure across the cluster is high.
 
 
-These are areas where HDFS is not a good fit as of today:
+**Cons:**
 
 * Low-latency data access  
 * List of small files  
