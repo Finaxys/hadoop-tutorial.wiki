@@ -23,18 +23,19 @@ HDFS is the distributed filesystem that comes with Hadoop and it stands for Hado
 
 * Very large files  
 * Streaming data access  
-HDFS is built arround  the idea that the most efficient data processing pattern is a *write once, read many times* pattern. The time to read the whole dataset (for analysis, say) is more important than the latency in reading the first record
+HDFS implements the *write once, read many times* pattern. The latency to access a record is less important than the time needed to read the whole dataset.
 * Commodity Hardware  
-Hadoop is designed to run on commodity hardware for which the chance of failure across the cluster is high.
+Hadoop is designed to be resilient to hardware failure.
 
 
 **Cons:**
 
 * Low-latency data access  
 * List of small files  
-Because the [namenode](#namenode) holds filesystem metadata in memory, the limit of the number of files in a filesystem is governed by the amount of memory on the namenode.
+In Hadoop, its the namenode that keep the filesystem metadata in memory. So as the number of files grows, the datanode's needed memory grows.
 * Multiple writers, arbitrary file modifications  
-Files in HDFS may be written to by a single writer. Writes are always at the end of the file, in append-only fashion. There are no support for multiple writers or for modifications at arbitrary offsets in the file.
+* In HDFS, writes are always at the end of the file, in append-only fashion. And files can only be written by a single writer at the time.
+
 
 
 # HDFS Concepts
