@@ -7,7 +7,7 @@
 * [[ATOM simulation parameters]]
 
 
-## Hadoop presentation
+## Hadoop basics
 #### Hadoop basics
 * [[What is Hadoop]]
 * [[MapReduce]]
