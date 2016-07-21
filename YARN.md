@@ -2,52 +2,24 @@
 * [Anatomy of a YARN Application Run](#anatomy-of-a-yarn-application-run)
 * [Scheduling in YARN - Quick Overview](#scheduling-in-yarn---quick-overview)
 
-Apache YARN (Yet Another Ressource Negotiator) is Hadoop's cluster ressource management system. It was introduced in Hadoop 2 to improve the MapReduce implementation **but it is general enough to support other distributed computing paradigms as well**.  
+Apache YARN (Yet Another Ressource Negotiator) is Hadoop's cluster ressource management system.  
+YARN works well with the MapReduce framework but is general enough to support other distributed computing frameworks.
 
-YARN provides APIs for requesting and working with cluster ressources, but these APIs are not typically used directly by user code. Instead, user write to higher-level APIs, provided by distributed computing frameworks, which themselves are built in YARN and hide the ressource management details from the user.  
+YARN usually works directlly with distributed computing framework such as MapReduce, Spark, ... Those framework use YARN to manage cluster ressource and the ressource management details are hidden from the user.
 
 The situation is illustrated by the figure below:
 ![](media/yarn-basics.png)
 
-There is also a layer of applications that build on the frameworks shown in the figure just above. Pig, Hive and Crunch are all examples of precessing frameworks that run on MapReduce, Spark or Tez (or on all three or others), and don't interact with YARN directly.
+There can also be another layer of abstraction: Pig, Hive or Crunch are processing frameworks that run on MapReduce, Spark, ... They don't interect with YARN directly and delegate this to the frameworks below them.
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Anatomy of a YARN Application Run
-YARN provides its core services via two types of long-running daemon: a *ressource manager* (one per cluster) to manage the use of ressources across the cluster, and *node managers* running on all the nodes in the cluster to launch and monitor *containers*.  
-A *container* executes an application-specific process with a constrained set of ressources (memory, CPU, ...).
-
-To run application on Yarn, a client contact the ressource manager and asks it to run a *application master* process. The ressource manager then find a node manager that can launch the application master un a container. Precisely what the application master does once it is running depends on the application? It could simply run a computation in the container and return the result to the client. Or it could request more containers from the ressource manager and use them to run a distributed computation. The latter is what MapReduce YARN application does.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# How does a YARN application runs ?
+YARN provides two daemon:
+* The *ressource manager* - one per cluster - who's in charge to manage the use of the ressource in the cluster
+* And *node managers* for every node in the cluster. This is the node managers that are in charge of lauching and monitoring the *containers*
+* A *container* executes an application-specific process with a constrained set of ressources (memory, CPU, ...)
 
 
 Here is a figure that summarize YARN core services:
