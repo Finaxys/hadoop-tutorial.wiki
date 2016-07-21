@@ -1,3 +1,5 @@
+![](media/hbase_logo.png)
+
 # Quick introduction
 
 HBase is a distributed column-oriented database built on top of HDFS. HBase is the Hadoop application to use when you require real-time read/write random access to very large datasets.
