@@ -5,22 +5,21 @@
 * [Scale MapReduce jobs on a cluster](#scale-mapreduce-jobs-on-a-cluster)
     * [Some terminology](#some-terminology)
     * [Map phase](#map-phase)
-    * [Reduce phase](#reduce-phase)
+    * [Reduce phase](#reduce-phase) 
 
-
-
-To take advantage of the parallel processing that Hadoop provides, we need to express queries as MapReduce jobs. We will first see the basic theory from a local point of view before explaining how it works on a cluster of machine.  
+MapReduce takes advantage of the parallel processing that Hadoop provides. It splits a given process in smaller ones and distributes it to the cluster in order to run it in a parallel manner.
   
 
 
 
 # Map then Reduce
 
-MapReduce works by breaking the processing into two phases: the [map phase]((#map-phase)) and the [reduce phase](#reduce-phase). Each phase has **key-value pairs as input and output**, the types of which may be chosen by the programmer. The programmer also specifies two functions: the map function and the reduce function.
+MapReduce breaks the processing into two phases: the map phase and the reduce phase.
 
-The input for the map phase is the raw data. During this phase, we "extract" what we need from the data. The output, as said before, is a key-value pair of what we are interested in.  
-This output is processed by the MapReduce framework before being send to the reduce function. This processing sorts and groups the key-value pairs **by keys**.  
-The reduce function (whose input must match the map function output) can now process the sorted and mapped data. The reduce function output represents the information we want from the raw data.
+The map phase go through the raw data and extract what we need from it (according to our MapReduce job's goal). The map phase is generally run on a node where the input data locally resides. This is called *data locality optimization*.
+
+The reduce phase then takes the map phase output as it's input. This phase can now process the mapped data and give us the information we want out of it.  
+Note that there can be one, several or none reduce tasks. You will find just below figures that represent data flow for this three options.
   
     
 ### Data flow in MapReduce
@@ -35,24 +34,15 @@ We clearly see here the different phases :
 * Finally, the reduce function does its job - get the maximum temperature for each year in this example - and produce its output
 
 
+![](media/MR-single-reducer-data-flow.png)
+*MapReduce data flow with a single reduce task*
+
+![](media/MR-zero-reducers-data-flow.png)
+*MapReduce data flow with a no reduce tasks*
+
 ### Code example
 
 Here is an java code example in the tutorial : the [TraceCount MapReduce job](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/TraceCount.java)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -66,11 +56,7 @@ To scale out, we need to store the data in a distributed filesystem (typically [
 * Hadoop runs the job by dividing it into *tasks*, of which there are two types: *map tasks* and *reduce tasks*. The tasks are scheduled using [[YARN]] and run on the nodes in the cluster. If a task fails, it will be automatically rescheduled to run on a different node.
 * Hadoop divides the input to a MapReduce job into fixed-size pieces called *input splits* or just *splits*. Hadoop creates one map task for each split, which runs the user-defined map function for each *record* in the split.
 
-## Map phase
 
-Hadoop does its best to run the map task on a node where the input data locally resides in HDFS, because it doesn't use valuable cluster bandwidht. This is called *data locality optimization*.
-
-Because map results are temporary, Map tasks write their output to the local disk, not to HDFS. If the node running the map task before the map output has been consumed by the reduce task, then Hadoop will automatically rerun the failed map task on another node.
 
 ## Reduce phase
 
@@ -78,8 +64,7 @@ Reduce tasks don"t have the advantage of data locality: the input to a single re
 
 The figure just below illustrates the data flow with a single reduce task. The dotted box indicate nodes, the dotted arrows show data transfers on a node and the solid arrows show data transfers between nodes.
 
-![](media/MR-single-reducer-data-flow.png)
-*MapReduce data flow with a single reduce task*
+
 
 
 The number of reduce tasks is not governed by the size of the input, but instead is specified independently.  
@@ -94,8 +79,7 @@ The data flow for the general case of multiple reduce tasks is illustrated by th
 
 Finally, it's also possible to have zero reduce tasks. This can be appropriated when the processing can be carried out entirely in parallel without the shuffle phase. In this case, the only off-node data transfert is when the map task write to HDFS (see figure just below).
 
-![](media/MR-zero-reducers-data-flow.png)
-*MapReduce data flow with a no reduce tasks*
+
 
 
 
