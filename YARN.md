@@ -3,7 +3,7 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
 ---
 
 **Table of Contents**
-* [Anatomy of a YARN Application Run](#anatomy-of-a-yarn-application-run)
+* [How does a YARN Application Runs?](#how-does-a-yarn-application-runs)
 * [Scheduling in YARN - Quick Overview](#scheduling-in-yarn---quick-overview)
 
 Apache YARN (Yet Another Ressource Negotiator) is Hadoop's cluster ressource management system.  
@@ -19,7 +19,7 @@ There can also be another layer of abstraction: Pig, Hive or Crunch are processi
 
 
 
-# How does a YARN application runs ?
+# How does a YARN Application Runs?
 YARN provides two types of daemon:
 * The *ressource manager* - one per cluster - who's in charge to manage the use of the ressource in the cluster
 * And *node managers* for every node in the cluster. This is the node managers that are in charge of lauching and monitoring the *containers*
