@@ -76,7 +76,7 @@ Hadoop has an abstract notion of filesystems, of which HDFS is just one implemen
 
 The main ones that ship with Hadoop are described in the table below:
 
-| FileSystem  | URI scheme  | Java implementation <br/>(all under org.apache.hadoop)  | Description |
+| FileSystem  | URI scheme | Description |
 |---|---|---|---|
 | Local  | `file` | A filesystem for a locally connected disk whith client-dise checksums. Use `RawLocalFileSystem` for a local filesystem with no checksums.  |
 | HDFS  | `hdfs` | Hadoop's distributed filesystem. HDFS is designed to work efficiently in conjunction with MapReduce  |
