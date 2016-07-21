@@ -43,7 +43,7 @@ In Hadoop, its the namenode that keep the filesystem metadata in memory. So as t
 ## Blocks
 
 A block size is the minimum amount of data that a disk can read or write. HDFS too has the concept of a block, but unlike regular filesystems, Hadoop's blocks are large: 128 MB by default.
-In HDFS, files are splitted in small parts to fit in the 128MB sized-blocks. This parts of the files are the stored as independant units.
+In HDFS, files are splited in small parts to fit in the 128MB sized-blocks. This parts of the files are the stored as independent units.
 
 **Why is a block in HDFS so large?**  
 The reason to large blocks in HDFS is to minimize the cost of seeks. If the block is large enough, the time it takes to transfer the data from the disk can be significantly longer than the time to seek to the start of the block. Thus, transferring a large file made of multiple blocks operates at the disk transfer rate.
@@ -62,7 +62,7 @@ Only it knows the filesystem tree and metadata for all the files and directories
 Namenode and Datanodes in picture:
 ![](media/hadoop-namenode-datanodes-summary.png)
 
-The namenode is the single point of failure of the system: without it, the filesystem can't be used. Furthermore, if the namenode fails, all the data is lost because it would be impossible to reconstruc the files from the blocks stored as independant units in the datanodes.  
+The namenode is the single point of failure of the system: without it, the filesystem can't be used. Furthermore, if the namenode fails, all the data is lost because it would be impossible to reconstruct the files from the blocks stored as independent units in the datanodes.  
 Note that Hadoop has mechanisms to make the namenode resilient to failure.  
 And furthermore, there is (since Hadoop 2), what's called [HDFS High Availability](https://hadoop.apache.org/docs/r2.7.1/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html).
 
@@ -73,7 +73,7 @@ And furthermore, there is (since Hadoop 2), what's called [HDFS High Availabilit
 
 # Hadoop FileSystems
 
-Hadoop has an abstract notion of filesystems, of which HDFS is just one implementation. The Java abstract class `org.apache.hadoop.fs.FileSystem` represents the client interface to a filesystem in Hadoop, and there are several concrete implementations.
+Hadoop has an abstract notion of filesystems, of which HDFS is just one implementation.
 
 The main ones that ship with Hadoop are described in the table below:
 
