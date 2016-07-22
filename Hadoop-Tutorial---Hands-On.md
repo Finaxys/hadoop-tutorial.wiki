@@ -5,10 +5,13 @@ See the [[Under the Hood]] section to apprehend how the different components and
 
 ## Hands On
 
-### Prerequisites
+### [[Prerequisites]]
 
 
-### Explore the different scenarios
+### [[Understand the `properties` Text File]]
+
+
+### Explore the Different Scenarios
 The following pages describe how each scenario work in details and how to run them on your machine
 * [HDFS and MapReduce](Scenario-1)
 * [AVRO, PARQUET and Spark](Scenario-2)
