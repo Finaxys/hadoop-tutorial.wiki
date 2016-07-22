@@ -3,9 +3,13 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
 ---
 
 **Table of Contents**
+* [Quick Introduction](#quick-introduction)
 * [How does a YARN Application Runs?](#how-does-a-yarn-application-runs)
 * [Scheduling in YARN - Quick Overview](#scheduling-in-yarn---quick-overview)
+* [Further Reading](#further-reading)
 
+
+# Quick Overview
 Apache YARN (Yet Another Ressource Negotiator) is Hadoop's cluster ressource management system.  
 YARN works well with the MapReduce framework but is general enough to support other distributed computing frameworks.
 
@@ -41,3 +45,8 @@ YARN provides different scheduling policies :
 * The [Fair Scheduler](https://hadoop.apache.org/docs/r2.7.2/hadoop-yarn/hadoop-yarn-site/FairScheduler.html)
 
 
+
+# Further Reading
+
+* [YARN Official Documentation](https://hadoop.apache.org/docs/r2.7.1/hadoop-yarn/hadoop-yarn-site/index.html)
+* [YARN and ZooKeeper Relationship](https://www.quora.com/What-is-the-relationship-between-YARN-and-ZooKeeper-which-both-manage-a-cluster-of-nodes)
