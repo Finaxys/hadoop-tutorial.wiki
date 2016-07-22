@@ -7,6 +7,7 @@
 * [Further Reading](#further-reading)
 	- [ZooKeeper Official Documentation](https://zookeeper.apache.org/doc/trunk/index.html)
 	- [ZooKeeper Tutorial on TutorialsPoint](http://www.tutorialspoint.com/zookeeper)
+	- [YARN and ZooKeeper Relationship](https://www.quora.com/What-is-the-relationship-between-YARN-and-ZooKeeper-which-both-manage-a-cluster-of-nodes)
 
 # Quick Introduction
 [Apache ZooKeeper](http://avro.apache.org/) is a high-performance coordination service for distributed applications.
