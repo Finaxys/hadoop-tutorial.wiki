@@ -20,7 +20,9 @@ Our goal here is to allow beginners to quickly apprehend the tutorial and all it
 
 It is with this goal in mind that we structured this wiki as follows:
 
-* The first section, [[Hadoop Presentation]]
+* The first section, [[Hadoop Presentation]], is a theoretical one and its purpose is to briefly introduce the Hadoop ecosystem to you.  
+If you already are familiar with one or more of this tools, feel free to skip those pages. But if you're not, we highly encourage you to reed them.
+* 
 
 This is why you will find some theoretical sections for each tool we use. If you already are familiar with one or more of this tools, feel free to skip those pages. But if you're not, we highly encourage you to reed them.
 
