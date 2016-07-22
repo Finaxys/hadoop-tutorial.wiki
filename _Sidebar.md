@@ -24,7 +24,7 @@
 
 
 ## [[Hadoop-Tutorial - Hands On]]
-* [[Lorem Ipsum]]
+* [[Under the Hood]]
 * [[Lorem Ipsum]]
 * [[Lorem Ipsum]]
 
