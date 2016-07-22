@@ -1,4 +1,7 @@
-## [Hadoop-Tutorial Under the Hood](under-the-hood)
+## How hadoop-tutorial works under the hood ?
+See the [[Under the Hood]] section to apprehend how the different components and frameworks of this toturial interacts with each other.
+
+
 
 ## Hands On
 * [HDFS and MapReduce](Scenario-1)
