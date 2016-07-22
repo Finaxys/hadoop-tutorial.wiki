@@ -3,4 +3,5 @@ This dataset will then be used in different big data framework for storage, stre
 
 
 Here is a diagramm summarizing the different screnarios workflows:
+
 ![](media/hadoop-tutorial-overview.png)
