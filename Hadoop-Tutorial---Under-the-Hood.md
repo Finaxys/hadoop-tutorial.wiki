@@ -2,7 +2,7 @@ Has explained in the [[Home]] page we use ATOM to generate a semi-structured mar
 This dataset will then be used in different big data framework for storage, streaming and processing (both batch and streaming processing).
 
 
-###Here is a diagram summarizing the different scenarios workflows:
+####Here is a diagram summarizing the different scenarios workflows:
 
 ![](media/hadoop-tutorial-overview.png)
 
