@@ -2,7 +2,14 @@ This project purpose is to present how some of the most popular big data technol
 
 
 We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data.  
-This data will be stored (or streamed) it in different formats and with different technologies ([[HDFS]], [[HBase]], [[Avro]] and [[Parquet]] formats, [[Kafka]]).  
+
+This data will be stored (or streamed) it in different formats and with different technologies:
+* We will store it using [[HDFS]] or [[HBase]]
+* We will also store it in different format using [[Avro]] and [[Parquet]] formats
+* Finally, we will see how to implement a stream of data with [[Kafka]]
+
+
+
 And finally, we process this data using different frameworks such as [[MapReduce]], [[Spark]] batching and [[Spark]] streaming.
 
 The dataset on which you'll be working will actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...).  
