@@ -1,4 +1,4 @@
-## Hadoop-Tutorial [[Under the Hood]]
+## [Hadoop-Tutorial Under the Hood](under-the-hood)
 
 ## Hands On
 * [HDFS and MapReduce]
