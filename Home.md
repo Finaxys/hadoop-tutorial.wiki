@@ -1,7 +1,7 @@
 This project purpose is to present how some of the most popular big data technologies work, but most importantly how they work together.
 
 
-General overview of the tutorial:
+**General overview of the tutorial:**
 * We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data.
 	- The dataset on which you'll be working actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...)
 	- One of the benefits of using [[ATOM]] is that it gives us [semistructured data](https://en.wikipedia.org/wiki/Semi-structured_data)
