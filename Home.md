@@ -23,5 +23,4 @@ Our goal here is to allow beginners to quickly apprehend the tutorial and all it
 
 * The first section, [[Hadoop Presentation]], is a theoretical one and its purpose is to briefly introduce the Hadoop ecosystem to you.  
 If you already are familiar with one or more of this tools, feel free to skip those pages. But if you're not, we highly encourage you to reed them.
-* The next section, [[Hadoop-Tutorial - Hands On]] is dedicated to explain in details hadoop-tutorial and its internal operating.
-* And finally, you will find in the [[Hands On]] section instructions to download, build, run the application and experiment with it.
+* The next section, [[Hadoop-Tutorial - Hands On]] is dedicated to explain in details hadoop-tutorial and its internal operating and guide you through running it and experimenting with it.
