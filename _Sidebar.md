@@ -23,7 +23,7 @@
 * [[ZooKeeper]]
 
 
-## [[Hadoop-Tutorial - Hands On]]
+## [[Hadoop-Tutorial]]
 #### [[Under the Hood]]
 #### Hands On
 * [[Prerequisites]]
