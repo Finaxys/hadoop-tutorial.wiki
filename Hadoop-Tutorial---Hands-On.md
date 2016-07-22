@@ -23,4 +23,15 @@ As you can see, there is four different scenarios depending on which choice you 
 	- You'll be able to test MapReduce jobs, Spark batch and Spark streaming on HBase
 * The fourth scenario is meant to introduce stream processing
 	- Kafka is there to ingest ATOM data as soon as it is produced
-	- Spark streaming will read the data from Kafka and process it as it is produced by ATOM.
+	- Spark streaming will read the data from Kafka and process it as it is produced by ATOM
+
+
+
+
+
+#### These four scenarios are covered with more details in the following sections:
+
+* [HDFS and MapReduce]
+* [AVRO, PARQUET and Spark]
+* [HBase with MapReduce, Spark and Spark streaming]
+* [Kafka and Spark streaming]

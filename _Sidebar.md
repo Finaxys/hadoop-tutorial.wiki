@@ -23,7 +23,7 @@
 * [[ZooKeeper]]
 
 
-## [[Hadoop-Tutorial - Under the Hood]]
+## [[Hadoop-Tutorial - Hands On]]
 * [[Lorem Ipsum]]
 * [[Lorem Ipsum]]
 * [[Lorem Ipsum]]
