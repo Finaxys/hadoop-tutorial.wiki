@@ -12,6 +12,11 @@
 # Quick Introduction
 [Apache ZooKeeper](http://avro.apache.org/) is a high-performance coordination service for distributed applications.
 
+Indispensible to:
+
+* [[HBase]]
+* [Storm](http://storm.apache.org/)
+* [[Kafka]]
 
 
 ZooKeeper is very fast, very simple and provides a set of guarantees that are as follows:

@@ -10,7 +10,7 @@ Here is a diagramm summarizing the different screnarios workflows:
 
 As you can see, there is four different scenarios depending on which choice you make in the *Data Production and Storage* phase.
 
-* The first scenario allows you to generate and store data manually:
+* The first scenario allows you to generate and store data manually
 	- ATOM will generate `.log` files that are plain text files
 	- You will then need to manually copy this files in your HDFS directory
 	- And finally, you'll be able to run MapReduce jobs on it
