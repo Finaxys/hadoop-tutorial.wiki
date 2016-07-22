@@ -45,4 +45,6 @@ Avro serializes fast in a binary structured format that is both compressible and
 
 * [AVRO Official WebSite](http://avro.apache.org/)
 * [AVRO Tutorial on TutorialsPoint](http://www.tutorialspoint.com/avro/)
+* [Data Interoperability with Apache Avro](http://blog.cloudera.com/blog/2011/07/avro-data-interop/)
+* [Improve Apache HBase Performance via Data Serialization with Apache Avro](http://blog.cloudera.com/blog/2016/05/how-to-improve-apache-hbase-performance-via-data-serialization-with-apache-avro/)
 
