@@ -2,7 +2,7 @@ Has explained in the [[Home]] page we use ATOM to generate a semi-structured mar
 This dataset will then be used in different big data framework for storage, streaming and processing (both batch and streaming processing).
 
 
-Here is a diagramm summarizing the different screnarios workflows:
+Here is a diagram summarizing the different scenarios workflows:
 
 ![](media/hadoop-tutorial-overview.png)
 
@@ -18,9 +18,9 @@ As you can see, there is four different scenarios depending on which choice you 
 	- We show you how to generate data in AVRO format
 	- There is also a Map job that translate AVRO formatted data into PARQUET formatted data
 	- You'll then be able to run Spark batch on the PARQUET formatted data
-* The thrird scenario uses HBase
+* The third scenario uses HBase
 	- ATOM data is directly stored by HBase which uses HDFS as its underlying storage system
 	- You'll be able to test MapReduce jobs, Spark batch and Spark streaming on HBase
 * The fourth scenario is meant to introduce stream processing
 	- Kafka is there to ingest ATOM data as soon as it is produced
-	- Spark streaming will streamingly read the data from Kafka and process it as it is produced by ATOM.
+	- Spark streaming will read the data from Kafka and process it as it is produced by ATOM.
