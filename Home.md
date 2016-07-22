@@ -5,7 +5,7 @@ This project purpose is to present how some of the most popular big data technol
 
 * We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data
 	- The dataset on which you'll be working actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...)
-	- One of the benefits of using [[ATOM]] is that it gives us [semistructured data](https://en.wikipedia.org/wiki/Semi-structured_data)
+	- One of the benefits of using [ATOM](What-is-ATOM) is that it gives us [semistructured data](https://en.wikipedia.org/wiki/Semi-structured_data)
 * This data will be stored (or streamed) it in different formats and with different technologies
 	- We will store it using [[HDFS]] or [[HBase]]
 	- We will also store it in different format using [[Avro]] and [[Parquet]] formats
