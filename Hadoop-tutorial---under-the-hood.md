@@ -2,4 +2,4 @@ Here we must explains the relations between the different components of the totu
 
 
 
-![](media/hadoop-tutorial.svg)
+![](media/hadoop-tutorial.png)
