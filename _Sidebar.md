@@ -29,7 +29,7 @@
 * [[Prerequisites]]
 * [The `properties` text file](properties)
 * Explore the Different Scenarios  
-	- [HDFS and MapReduce](Scenario-1)
+	- [HDFS and MapReduce](scenario-1-hdfs-and-mapreduce)
 	- [AVRO, PARQUET and Spark](Scenario-2)
 	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3)
 	- [Kafka and Spark streaming](Scenario-4)
