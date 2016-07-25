@@ -9,11 +9,13 @@ Read the official documentation [Getting Started](http://kafka.apache.org/docume
 
 
 1. Getting Started
+
 	1.1 Introduction
 	1.2 Use Cases
 	1.3 Quick Start
 	1.4 Ecosystem
 	1.5 Upgrading
+
 2. API
 	2.1 Producer API
 	2.2 Consumer API
