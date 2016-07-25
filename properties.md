@@ -4,15 +4,39 @@ Lots of the lines on the file refer to the simulation parameters. The significat
 
 
 
-The rest of the hadoop-tutorial properties are explained just below
+The rest of the hadoop-tutorial properties are explained just below.
 
 
 ### Simulation output choice
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| simul.output.file | Boolean value to whether or not enable the local .log file output for the simulation | false |
+| simul.output.kafka | Boolean value to whether or not enable Kafka output for the simulation | false |
+| simul.output.hbase | Boolean value to whether or not enable HBase output for the simulation | false |
+| simul.output.avro | Boolean value to whether or not enable Avro output for the simulation | false |
+
+You need to set at least one to true to get a result or use parameters directly in the command interface when running `./atom-generate.sh`:
+	- -file for local `.log` files
+	- -kafka for Kafka
+	- -hbase for HBase
+	- -avro for Avro
+
+As you will see later on in the scenarios sections, you will need to install each tool you want to use as output additionnally to what's described as needed in the [[Prerequisites]] section.
+
+
 simul.output.file=false
 simul.output.kafka=true
 simul.output.hbase=false
 simul.output.avro=false
- #simul.output.file=simul.out
+ 
+
+
+
+Questions : à quoi sert les commentés ? on peut les enlever ?
+	#simul.output.file=simul.out
+
+
 
 ### Simulation ????
 simul.worker=10
@@ -41,3 +65,15 @@ dest.hdfs.parquet=/parquet
 kafka.topic=atomTopic
 kafka.quorum=localhost:2181
 bootstrap.kafka.servers=localhost:9092
+
+
+| Propertie | Signification | Default value |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
