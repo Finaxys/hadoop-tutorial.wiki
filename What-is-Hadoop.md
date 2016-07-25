@@ -2,8 +2,9 @@
 
 ---  
 
-**We strongly encourage you to read [*Hadoop: The Definitive Guide*](http://shop.oreilly.com/product/0636920033448.do) to get a complete understanding of Hadoop**.  
-**You may also go to the [Official documentation](https://hadoop.apache.org/docs/r2.7.2/index.html) for all informations and details**.
+**We strongly encourage you to read [*Hadoop: The Definitive Guide*](http://shop.oreilly.com/product/0636920033448.do) to get a complete understanding of Hadoop.**  
+**You may also go to the [Official documentation](https://hadoop.apache.org/docs/r2.7.2/index.html) for all informations and details.**  
+**And here is an interesting post: [Hadoop architectural overview](https://www.datadoghq.com/blog/hadoop-architecture-overview/).**
 
 ---
 
