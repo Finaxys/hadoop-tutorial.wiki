@@ -17,10 +17,11 @@ The rest of the hadoop-tutorial properties are explained just below.
 | simul.output.avro | Boolean value to whether or not enable Avro output for the simulation | false |
 
 You need to set at least one to true to get a result or use parameters directly in the command interface when running `./atom-generate.sh`:
-	- -file for local `.log` files
-	- -kafka for Kafka
-	- -hbase for HBase
-	- -avro for Avro
+
++ -file for local `.log` files
++ -kafka for Kafka
++ -hbase for HBase
++ -avro for Avro
 
 As you will see later on in the scenarios sections, you will need to install each tool you want to use as output additionnally to what's described as needed in the [[Prerequisites]] section.
 
