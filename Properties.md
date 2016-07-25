@@ -41,9 +41,6 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 
 ### Configuration file location for Hadoop and HBase
-=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/core-site.xml
-=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
-=/usr/local/Cellar/hbase/1.2.2/conf/hbase-site.xml
 
 | Propertie | Signification | Default value |
 |---|---|---|
@@ -54,31 +51,39 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 The default values are not important because you need to write the path of the files according to your local installations of Hadoop and HBase.
 
 ### HBase options
-hbase.autoflush=false
-hbase.stackputs=1000
-hbase.table=trace
-hbase.cf=cf
-hbase.table.spark.result=SparkResult
-
-### Avro storage file location
-dest.hdfs.avro=/avro
-
-### Parquet storage file location
-dest.hdfs.parquet=/parquet
-
-### Kafka option
-kafka.topic=atomTopic
-kafka.quorum=localhost:2181
-bootstrap.kafka.servers=localhost:9092
-
 
 | Propertie | Signification | Default value |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| hbase.autoflush | ??? | false |
+| hbase.stackputs | ??? | 1000 |
+| hbase.table | ??? | trace |
+| hbase.cf | ??? | cf |
+| hbase.table.spark.result | ??? | SparkResult |
+
+
+### Avro storage file location
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| dest.hdfs.avro | The default location where Avro format generated files will be stored in HDFS | /avro |
+
+
+
+### Parquet storage file location
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| dest.hdfs.parquet | The default location where Parquet format generated files will be stored in HDFS | /parquet |
+
+
+### Kafka option
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| kafka.topic | The name of the Kafka topic where Atom will publish the simulations data and from which any stream processing framework will read | atomTopic |
+| kafka.quorum | ??? | localhost:2181 |
+| bootstrap.kafka.servers | ??? | localhost:9092 |
+
+
+
+
