@@ -23,16 +23,8 @@ You need to set at least one to true to get a result or use parameters directly 
 + -hbase for HBase
 + -avro for Avro
 
-As you will see later on in the scenarios sections, you will need to install each tool you want to use as output additionnally to what's described as needed in the [[Prerequisites]] section.
-
-
-simul.output.file=false
-simul.output.kafka=true
-simul.output.hbase=false
-simul.output.avro=false
+As you will see later on in the scenarios sections, you will need to install each tool you want to use as output (additionnally to what's described as needed in the [[Prerequisites]] section).
  
-
-
 
 Questions : à quoi sert les commentés ? on peut les enlever ?
 	#simul.output.file=simul.out
@@ -40,21 +32,33 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 
 ### Simulation ????
-simul.worker=10
-simul.flushRatio=1000
-simul.bufferSize=1000
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| simul.worker | ???? | 10 |
+| simul.flushRatio | ???? | 1000 |
+| simul.bufferSize | ???? | 1000 |
+
 
 ### Configuration file location for Hadoop and HBase
-hadoop.conf.core=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/core-site.xml
-hadoop.conf.hdfs=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
-hbase.conf.hbase=/usr/local/Cellar/hbase/1.2.2/conf/hbase-site.xml
-hbase.table=trace
-hbase.table.spark.result=SparkResult
-hbase.cf=cf
+=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/core-site.xml
+=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
+=/usr/local/Cellar/hbase/1.2.2/conf/hbase-site.xml
+
+| Propertie | Signification | Default value |
+|---|---|---|
+| hadoop.conf.core | The location of the Hadoop's configuration file `core-site.xml` | Not important |
+| hadoop.conf.hdfs | The location of the Hadoop's configuration file `hdfs-site.xml` | Not important |
+| hbase.conf.hbase | The location of the HBase's configuration file `hbase-site.xml` | Not important |
+
+The default values are not important because you need to write the path of the files according to your local installations of Hadoop and HBase.
 
 ### HBase options
 hbase.autoflush=false
 hbase.stackputs=1000
+hbase.table=trace
+hbase.cf=cf
+hbase.table.spark.result=SparkResult
 
 ### Avro storage file location
 dest.hdfs.avro=/avro
@@ -70,11 +74,11 @@ bootstrap.kafka.servers=localhost:9092
 
 | Propertie | Signification | Default value |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
