@@ -1,4 +1,4 @@
-Table of Contents
+**Table of Contents**
 
 * [Bug when generating Parquet data from Avro data](#bug-when-generating-parquet-data-from-avro-data)
 	* [Bug log](#bug-log)
