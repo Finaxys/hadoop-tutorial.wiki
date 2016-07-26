@@ -14,7 +14,6 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 #### Update `properties.txt`
 You need to set up the good path to Hadoop configuration files.  
 Here is the properties you need to change:
-
 * hadoop.conf.core : the conf file is core-site.xml
 * hadoop.conf.hdfs : the conf file is hdfs-site.xml
 
