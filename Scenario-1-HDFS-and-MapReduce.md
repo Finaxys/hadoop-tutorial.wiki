@@ -13,8 +13,9 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 	* [Check that Hadoop (HDFS and YARN) is running](#check-that-hadoop-hdfs-and-yarn-is-running)
 		* [Web Interfaces](#web-interfaces)
 	* [Stoping Hadoop](#stoping-hadoop)
-* [Run Scenario 1 - Hadoop's HDFS and MapReduce](#run-scenario-1---hadoop's-hdfs-and-mapreduce)
-	* [Generate Atom files simulation into `AtomLogs/`](#generate-atom-files-simulation-into-`atomlogs/`)
+
+* [Run Scenario 1 - Hadoop's HDFS and MapReduce](#run-scenario-1---hadoops-hdfs-and-mapreduce)
+	* [Generate Atom files simulation into `AtomLogs/`](#generate-atom-files-simulation-into-atomlogs)
 	* [Copy generated data in HDFS](#copy-generated-data-in-hdfs)
 		* [Small exercice](#small-exercice)
 	* [Execute MapReduce jobs](#execute-mapreduce-jobs)
