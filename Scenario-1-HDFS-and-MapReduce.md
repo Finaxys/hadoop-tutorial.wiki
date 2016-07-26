@@ -5,13 +5,13 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 ## Prerequisites
 
 
-#### Install Hadoop on your machine in pseudodistributed mode:
+### Install Hadoop on your machine in pseudodistributed mode:
 
 * [Linux](https://hadoop.apache.org/docs/r2.7.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 * [OSX](https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/)
 
 
-#### Update `properties.txt`
+### Update `properties.txt`
 You need to set up the good path to Hadoop configuration files.  
 
 Here is the properties you need to change:
@@ -27,7 +27,7 @@ hadoop.conf.hdfs=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
 ```
 
 
-#### Environment variable for Hadoop
+### Environment variable for Hadoop
 This is not mandatory but it does simplfy things.  
 Just set up an environment variable for your Hadoop installation folder and then add it to your path.
 
@@ -42,7 +42,7 @@ export PATH=$PATH:$HADOOP_HOME/bin/
 ```
 
 
-#### Check that Hadoop runs
+### Check that Hadoop runs
 
 Type the following command
 
@@ -62,7 +62,7 @@ This command was run using /usr/local/Cellar/hadoop/2.7.2/libexec/share/hadoop/c
 ```
 
 
-#### Format HDFS
+### Format HDFS
 
 Before we can run Hadoop we first need to format the HDFS using
 
@@ -71,7 +71,7 @@ hdfs namenode -format
 ```
 
 
-#### Starting Hadoop
+### Starting Hadoop
 
 We just have to run shell scripts provided by Hadoop.  
 
@@ -86,7 +86,7 @@ Otherwise, give the full path to the shell scrips located in the `sbin` folder.
 Example: `/usr/local/Cellar/hadoop/2.6.0/sbin/start-dfs.sh`
 
 
-#### Check that Hadoop is running
+### Check that Hadoop is running
 Type the `jps` command in your terminal and you should see this output
 
 ```
@@ -102,7 +102,7 @@ Type the `jps` command in your terminal and you should see this output
 ```
 
 
-#### Stoping Hadoop
+### Stoping Hadoop
 
 ```
 stop-yarn.sh
@@ -111,7 +111,7 @@ stop-dfs.sh
 
 ## Run Scenario 1 - Hadoop's HDFS and MapReduce
 
-#### Generate Atom files simulation into AtomLogs/
+### Generate Atom files simulation into AtomLogs/
 
 * Update properties.txt to set your output choice to local file
 	* `simul.output.file=true`
@@ -119,7 +119,7 @@ stop-dfs.sh
 * Run the command (from the project directory) that generates data
 	* `./atom-generate.sh`
 
-##### Copy generated data in HDFS
+#### Copy generated data in HDFS
 
 * Create working directories on HDFS
 	* `$HADOOP_HOME/bin/hdfs dfs -mkdir /user/`
@@ -128,7 +128,7 @@ stop-dfs.sh
 * Put Atom logs files on HDFS
 	* `$HADOOP_HOME/bin/hdfs dfs -put AtomLogs/* /user/pierre/input/`
 
-##### Small exercice :
+#### Small exercice :
 
 * Look through admin interface created files in HDFS
 * Check allocated bloc size
