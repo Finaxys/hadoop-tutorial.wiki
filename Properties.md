@@ -31,7 +31,7 @@ You need to set at least one to true to get a result or use parameters directly 
 + -hbase for HBase
 + -avro for Avro
 
-As you will see later on in the scenarios sections, you will need to install each tool you want to use as output (additionnally to what's described as needed in the [[Prerequisites and Build]] section).
+As you will see later on in the scenarios sections, you will need to install each tool you want to use as output (additionally to what's described as needed in the [[Prerequisites and Build]] section).
  
 
 Questions : à quoi sert les commentés ? on peut les enlever ?
