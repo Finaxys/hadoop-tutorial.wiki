@@ -16,11 +16,11 @@ Source: [*Hadoop: The Definitive Guide*, Fourth Edition, by Tom White (O'Reilly)
 
 # Quick Introduction
 [Apache Avro](http://avro.apache.org/) is a **language-neutral data serialization system**.  
-Hadoop uses [not sure] its Writable interface to serialize data and write it to files in HDFS. But this interface lacks language portability.  
+Hadoop uses [not sure] its Writable interface to serialize data and writes it to files in HDFS. But this interface lacks language portability.  
 This is where Avro comes in, as it deals with data format that can be serialized and deserialized by multiple languages.
 
-To achive this, Avro relies on its schema-based system and uses JSON format to declare the data structures.  
-Avro serializes fast in a binary structured format that is both compressible and splittable, which is a real advantage for a distrubuted file system. Furthermore, Avro stores its schema along the data in the files it creates for any further processing.
+To achieve this, Avro relies on its schema-based system and uses JSON format to declare the data structures.  
+Avro serializes fast in a binary structured format that is both compressible and splittable, which is a real advantage for a distributed file system. Furthermore, Avro stores its schema along the data in the files it creates for any further processing.
 
 
 
