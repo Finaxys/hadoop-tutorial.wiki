@@ -10,7 +10,7 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 	* [Check that Hadoop runs](#check-that-hadoop-runs)
 	* [Format HDFS](#format-hdfs)
 	* [Starting Hadoop](#starting-hadoop)
-	* [Check that Hadoop (HDFS and YARN) is running](check-that-hadoop-hdfs-and-yarn-is-running)
+	* [Check that Hadoop (HDFS and YARN) is running](#check-that-hadoop-hdfs-and-yarn-is-running)
 		* [Web Interfaces](#web-interfaces)
 	* [Stoping Hadoop](#stoping-hadoop)
 * [Run Scenario 1 - Hadoop's HDFS and MapReduce](#run-scenario-1---hadoop's-hdfs-and-mapreduce)
