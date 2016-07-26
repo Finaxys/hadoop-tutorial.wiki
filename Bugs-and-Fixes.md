@@ -1,8 +1,15 @@
+Table of Contents
+
+* [Bug when generating Parquet data from Avro data](#bug-when-generating-parquet-data-from-avro-data)
+	* [Bug log](#bug-log)
+	* [Fixing Attempts](#fixing-attempts)
+
+
 # Bug when generating Parquet data from Avro data
 
-This seems to be OSX related and the errors looks like this
+## Bug log
 
->! Spoiler text
+This seems to be OSX related and the errors looks like this
 
 ```
 java.lang.reflect.InvocationTargetException
@@ -156,3 +163,50 @@ org.apache.hadoop.ipc.RemoteException(org.apache.hadoop.hdfs.server.namenode.Lea
 	at org.apache.hadoop.hdfs.DFSOutputStream$DataStreamer.run(DFSOutputStream.java:449)
 16/07/26 14:45:22 INFO mapred.LocalJobRunner: map > map
 ```
+
+
+## Fixing Attempts
+
+### Add the `snappy` dependency and build the project again --> Not working
+
+```
+<dependency>
+    <groupId>org.xerial.snappy</groupId>
+    <artifactId>snappy-java</artifactId>
+    <version>1.1.2.6</version>
+</dependency>
+```
+
+### Add the `snappy` dependency with extra setting and build the project again --> Not working
+
+```
+<dependency>
+    <groupId>org.xerial.snappy</groupId>
+    <artifactId>snappy-java</artifactId>
+    <version>1.1.2.6</version>
+    <type>jar</type>
+    <scope>provided</scope>
+</dependency>
+```
+
+## Keep the `snappy` dependency with extra setting and remove `snappy` from `spark` dependency
+
+```
+<dependency> <!-- Spark dependency -->
+    <groupId>org.apache.spark</groupId>
+    <artifactId>spark-core_2.10</artifactId>
+    <version>${spark.version}</version>
+    <exclusions>
+        <exclusion>
+            <groupId>org.eclipse.jetty.orbit</groupId>
+            <artifactId>javax.servlet</artifactId>
+        </exclusion>
+        <!-- Solve error for mac when running the AvroParquetConverter class to translate Avro into Parquet -->
+        <exclusion>
+            <groupId>org.xerial.snappy</groupId>
+            <artifactId>snappy-java</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+```
+
