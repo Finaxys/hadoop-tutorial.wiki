@@ -62,6 +62,37 @@ This command was run using /usr/local/Cellar/hadoop/2.7.2/libexec/share/hadoop/c
 ```
 
 
+#### Format HDFS
+
+Before we can run Hadoop we first need to format the HDFS using
+
+```
+hdfs namenode -format
+```
+
+
+#### Starting Hadoop
+
+We just have to run shell scripts provided by Hadoop.  
+
+If you've added $HADOOP_HOME to your PATH, just type
+
+```
+start-dfs.sh
+start-yarn.sh
+```
+
+Otherwise, give the full path to the shell scrips located in the `sbin` folder.  
+Example: `/usr/local/Cellar/hadoop/2.6.0/sbin/start-dfs.sh`
+
+
+#### Stoping Hadoop
+
+```
+stop-yarn.sh
+stop-dfs.sh
+```
+
 ## Run Scenario 1 - Hadoop's HDFS and MapReduce
 
 #### Generate Atom files simulation into AtomLogs/
