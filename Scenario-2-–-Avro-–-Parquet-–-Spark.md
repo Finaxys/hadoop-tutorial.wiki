@@ -53,3 +53,14 @@ $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.t
 ```
 
 We use `$HADOOP_HOME/bin/hadoop` so that the command is run from the HDFS root path allowing the `/avro` path to be valid. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
+
+
+
+---
+WHAT IS THIS FOR ???? Is it needed to run the command above ??
+
+to launch or compile the Avro Parquet Converter (MapReduce Job)
+
+cp ~/.m2/repository/org/apache/avro/avro-mapred/1.7.7/avro-mapred-1.7.7-hadoop2.jar ~/.m2/repository/org/apache/avro/avro-mapred/1.7.7/avro-mapred-1.7.7.jar
+
+---
