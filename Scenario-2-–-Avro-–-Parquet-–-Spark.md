@@ -9,6 +9,8 @@ In this scenario, we see how to generate data in Avro format, translate this dat
 
 # Avro
 
+### Overview
+
 In the first step of this scenario, the application generates data, translates it into Avro format and stores it in HDFS.  
 
 To enable it, you must update `properties.txt` and set your output choice to Avro : `simul.output.avro=true`.  
@@ -34,5 +36,20 @@ java -jar ~/.m2/repository/org/apache/avro/avro-tools/1.7.7/avro-tools-1.7.7.jar
 
 The `~/.m2` directory is the default location for the Maven local repository. This is a local folder that is used to store all your project’s dependencies (plugin jars and other files which are downloaded by Maven). When you build a Maven project, all dependency files will be stored in your Maven local repository.
 
-
 As you can see in the `pom.xml` Maven file, we've included the `avro-tools` dependency to the project, dependency that is used here to generated one java class for each Avro schema.
+
+
+# Parquet
+
+Once Avro data is generated, we can translate it into Parquet format using a Map job (whithout the reduce phase).
+
+In a similar way, you will find the `dest.hdfs.parquet` property in the `properties.txt` file that is here to define the path were Parquet formatted data will be stored in HDFS. By default, it is set to `/parquet`.
+
+
+To generate Parquet data from Avro files, run the following command
+
+```
+$HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.tutorials.utils.parquet.AvroParquetConverter
+```
+
+We use `$HADOOP_HOME/bin/hadoop` to make it look like the command is run from the HDFS root path so the `/avro` data can be found. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
