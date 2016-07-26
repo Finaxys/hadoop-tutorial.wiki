@@ -156,7 +156,6 @@ Execute the MapReduce job (the process will be logging information on itself on 
 
 ```
 $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar TraceCount /user/pierre/input /user/pierre/tracecount
-
 ```
 
 Display result
@@ -175,7 +174,6 @@ Execute the MapReduce job (the process will be logging information on itself on 
 
 ```
 $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar AgentPosition /user/pierre/input/ /user/pierre/agentposition
-
 ```
 
 Display result
