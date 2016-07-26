@@ -11,5 +11,5 @@ See the [[Under the Hood]] section to apprehend how the different components and
 The following pages describe how each scenario work in details and how to run them on your machine
 	- [HDFS and MapReduce](scenario-1-–-hdfs-and-mapreduce)
 	- [Avro, Parquet and Spark](Scenario-2-–-Avro-–-Parquet-–-Spark)
-	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3)
+	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3-–-Hbase-–-MapReduce-–-Spark-batch-and-streaming)
 	- [Kafka and Spark streaming](Scenario-4)
