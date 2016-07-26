@@ -208,4 +208,27 @@ $HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/agentposition/part-r-00000
 
 
 
+### MapReduce Exercices - Implement your own MapReduce jobs
+
+#### Exercice 1
+Implement a  MapReduce function which calculate the volume of order for each order book
+
+##### Calculate agent position per day (Join example) [help] : c'est juste après l'exercice 1 mais à quoi ça sert ? A donner un exemple de JOIN dans MapReduce ?
+
+```
+-- Execute command
+$HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar LeftOrder /user/pierre/input/ /user/pierre/leftorder
+-- Display result
+$HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/leftorder/part-r-00000
+```
+
+##### Exercice 2
+Implement a  MapReduce function which calculate the volume of executed order for each order book
+
+
+
+
+
+
+
 
