@@ -4,7 +4,7 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 **Table of Contents**
 
 * [Prerequisites](#prerequisites)
-	* [Install Hadoop on your machine in pseudodistributed mode](#install-hadoop-on-your-machine-in-pseudodistributed-mode)
+	* [Install Hadoop on your machine in pseudo-distributed mode](#install-hadoop-on-your-machine-in-pseudodistributed-mode)
 	* [Update `properties.txt`](#update-properties.txt)
 	* [Environment variable for Hadoop](#environment-variable-for-hadoop)
 	* [Check that Hadoop runs](#check-that-hadoop-runs)
@@ -33,7 +33,7 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 # Prerequisites
 
 
-### Install Hadoop on your machine in pseudodistributed mode
+### Install Hadoop on your machine in pseudo-distributed mode
 
 * [Linux](https://hadoop.apache.org/docs/r2.7.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 * [OSX](https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/)
@@ -56,7 +56,7 @@ hadoop.conf.hdfs=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
 
 
 ### Environment variable for Hadoop
-This is not mandatory but it does simplfy things.  
+This is not mandatory but it does simplify things.  
 Just set up an environment variable for your Hadoop installation folder and then add it to your path.
 
 For example, here is mine:
