@@ -167,7 +167,7 @@ org.apache.hadoop.ipc.RemoteException(org.apache.hadoop.hdfs.server.namenode.Lea
 
 ## Fixing Attempts
 
-### Add the `snappy` dependency and build the project again --> Not working
+##### Add the `snappy` dependency and build the project again --> Not working
 
 ```
 <dependency>
@@ -177,7 +177,7 @@ org.apache.hadoop.ipc.RemoteException(org.apache.hadoop.hdfs.server.namenode.Lea
 </dependency>
 ```
 
-### Add the `snappy` dependency with extra setting and build the project again --> Not working
+##### Add the `snappy` dependency with extra setting and build the project again --> Not working
 
 ```
 <dependency>
@@ -189,7 +189,7 @@ org.apache.hadoop.ipc.RemoteException(org.apache.hadoop.hdfs.server.namenode.Lea
 </dependency>
 ```
 
-## Keep the `snappy` dependency with extra setting and remove `snappy` from `spark` dependency
+##### Keep the `snappy` dependency with extra setting and remove `snappy` from `spark` dependency --> Not working
 
 ```
 <dependency> <!-- Spark dependency -->
