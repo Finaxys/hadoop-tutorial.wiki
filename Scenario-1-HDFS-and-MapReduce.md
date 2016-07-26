@@ -5,7 +5,7 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 ## Prerequisites
 
 
-#### Install Hadoop on your machine:
+#### Install Hadoop on your machine in pseudodistributed mode:
 
 * [Linux](https://hadoop.apache.org/docs/r2.7.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 * [OSX](https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/)
@@ -53,7 +53,7 @@ hadoop version
 You should have an output looking like this:
 
 ```
-adoop 2.7.2
+Hadoop 2.7.2
 Subversion https://git-wip-us.apache.org/repos/asf/hadoop.git -r b165c4fe8a74265c792ce23f546c64604acf0e41
 Compiled by jenkins on 2016-01-26T00:08Z
 Compiled with protoc 2.5.0
