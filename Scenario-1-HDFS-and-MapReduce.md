@@ -86,7 +86,7 @@ Otherwise, give the full path to the shell scrips located in the `sbin` folder.
 Example: `/usr/local/Cellar/hadoop/2.6.0/sbin/start-dfs.sh`
 
 
-### Check that Hadoop is running
+### Check that Hadoop (HDFS and YARN) is running
 Type the `jps` command in your terminal and you should see this output
 
 ```
@@ -101,6 +101,11 @@ Type the `jps` command in your terminal and you should see this output
 46783 NodeManager		-- This is a YARN component
 ```
 
+
+#### Web Interfaces
+
+* Hadoop 	-->  	http://localhost:50070
+* YARN 		--> 	http://localhost:8088/cluster
 
 ### Stoping Hadoop
 
