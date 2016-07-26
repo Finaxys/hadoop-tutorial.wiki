@@ -43,7 +43,7 @@ As you can see in the `pom.xml` Maven file, we've included the `avro-tools` depe
 
 Once Avro data is generated, we can translate it into Parquet format using a Map job (whithout the reduce phase).
 
-In a similar way, you will find the `dest.hdfs.parquet` property in the `properties.txt` file that is here to define the path were Parquet formatted data will be stored in HDFS. By default, it is set to `/parquet`.
+Like with Avro, you will find the `dest.hdfs.parquet` property in the `properties.txt` file that is here to define the path were Parquet formatted data will be stored in HDFS. By default, it is set to `/parquet`.
 
 
 To generate Parquet data from Avro files, run the following command
