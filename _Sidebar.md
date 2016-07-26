@@ -36,4 +36,4 @@
 
 
 
-## [[Bugs ang Fixes]]
+## [[Bugs and Fixes]]

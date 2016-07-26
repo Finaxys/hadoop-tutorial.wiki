@@ -46,11 +46,13 @@ Once Avro data is generated, we can translate it into Parquet format using a Map
 Like with Avro, you will find the `dest.hdfs.parquet` property in the `properties.txt` file that is here to define the path were Parquet formatted data will be stored in HDFS. By default, it is set to `/parquet`.
 
 
-To generate Parquet data from Avro files, run the following command
+To generate Parquet data from Avro files, run the following command [ERROR see this file](Bugs-and-Fixes)
 
 ```
 $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.tutorials.utils.parquet.AvroParquetConverter
 ```
+
+
 
 We use `$HADOOP_HOME/bin/hadoop` so that the command is run from the HDFS root path allowing the `/avro` path to be valid. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
 
