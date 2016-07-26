@@ -30,6 +30,6 @@
 * [The `properties` text file](properties)
 * Explore the Different Scenarios  
 	- [HDFS and MapReduce](scenario-1-hdfs-and-mapreduce)
-	- [AVRO, PARQUET and Spark](Scenario-2)
+	- [Avro, Parquet and Spark](Scenario-2---Avro---Parquet---Spark)
 	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3)
 	- [Kafka and Spark streaming](Scenario-4)
