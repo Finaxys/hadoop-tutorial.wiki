@@ -21,7 +21,13 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 	* [Execute MapReduce jobs](#execute-mapreduce-jobs)
 		* [TraceCount](#tracecount)
 		* [AgentPosition](#agentposition)
+	* [MapReduce Exercices - Implement your own MapReduce jobs](#mapreduce-exercices---implement-your-own-mapreduce-jobs)
+		* [Exercice 1](#exercice-1)
+		* [Exercice 2](#exercice-2)
 
+* [Stop the Application and Clean Data](#stop-the-application-and-clean-data)
+	* [Clean Data](#clean-data)
+	* [Stop YARN and HDFS](#stop-yarn-and-hdfs)
 
 
 # Prerequisites
@@ -136,6 +142,23 @@ stop-yarn.sh
 stop-dfs.sh
 ```
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Run Scenario 1 - Hadoop's HDFS and MapReduce
 
 ### Generate Atom files simulation into `AtomLogs/`
@@ -213,7 +236,7 @@ $HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/agentposition/part-r-00000
 #### Exercice 1
 Implement a  MapReduce function which calculate the volume of order for each order book
 
-##### Calculate agent position per day (Join example) [help] : c'est juste après l'exercice 1 mais à quoi ça sert ? A donner un exemple de JOIN dans MapReduce ?
+Calculate agent position per day (Join example) [help] : c'est juste après l'exercice 1 mais à quoi ça sert ? A donner un exemple de JOIN dans MapReduce ?
 
 ```
 -- Execute command
@@ -222,8 +245,33 @@ $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar LeftOrder /u
 $HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/leftorder/part-r-00000
 ```
 
-##### Exercice 2
+#### Exercice 2
 Implement a  MapReduce function which calculate the volume of executed order for each order book
+
+
+
+
+
+
+
+# Stop the Application and Clean Data
+
+### Clean Data
+
+```
+$HADOOP_HOME/bin/hdfs dfs -rm -r /user/pierre/agentposition
+$HADOOP_HOME/bin/hdfs dfs -rm -r /user/pierre/tracecount
+$HADOOP_HOME/bin/hdfs dfs -rm -r /user/pierre/leftorder
+```
+    
+### Stop YARN and HDFS
+
+```
+$HADOOP_HOME/sbin/stop-yarn.sh
+$HADOOP_HOME/sbin/stop-dfs.sh
+```
+
+
 
 
 
