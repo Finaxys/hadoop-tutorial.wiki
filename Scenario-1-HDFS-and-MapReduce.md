@@ -2,7 +2,7 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 
 
 
-## Prerequisites
+# Prerequisites
 
 
 ### Install Hadoop on your machine in pseudodistributed mode:
@@ -114,13 +114,14 @@ stop-yarn.sh
 stop-dfs.sh
 ```
 
-## Run Scenario 1 - Hadoop's HDFS and MapReduce
+# Run Scenario 1 - Hadoop's HDFS and MapReduce
 
 ### Generate Atom files simulation into AtomLogs/
 
 * Update `properties.txt` to set your output choice to local file
 	* `simul.output.file=true`
 * You can update log4j2.xml to change output directory and rolling file strategy
+	* By default, files will be written in `../AtomLogs/` directory
 * Run the command (from the project directory) that generates data
 	* `./atom-generate.sh`
 
@@ -138,6 +139,51 @@ stop-dfs.sh
 * Look through admin interface created files in HDFS
 * Check allocated bloc size
 * Now try to find the files in the local file system and compare file size
+
+
+
+### Execute MapReduce jobs
+
+MapReduce jobs java source files can be found in [/src/main/java/](https://github.com/Finaxys/hadoop-tutorial/tree/master/src/main/java)
+
+#### TraceCount
+
+This MapReduce job .................  
+The source file path is `hadoop-tutorial/src/main/java/TraceCount.java`.
+
+
+Execute the MapReduce job (the process will be logging information on itself on the terminal)
+
+```
+$HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar TraceCount /user/pierre/input /user/pierre/tracecount
+
+```
+
+Display result
+
+```
+$HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/tracecount/part-r-00000
+```
+
+
+#### AgentPosition
+
+This MapReduce job .................  
+The source file path is `hadoop-tutorial/src/main/java/AgentPosition.java`.
+
+Execute the MapReduce job (the process will be logging information on itself on the terminal)
+
+```
+$HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar AgentPosition /user/pierre/input/ /user/pierre/agentposition
+
+```
+
+Display result
+
+```
+$HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/agentposition/part-r-00000
+```
+
 
 
 
