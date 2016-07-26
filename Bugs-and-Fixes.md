@@ -2,6 +2,8 @@
 
 This seems to be OSX related and the errors looks like this
 
+>! Spoiler text
+
 ```
 java.lang.reflect.InvocationTargetException
 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
