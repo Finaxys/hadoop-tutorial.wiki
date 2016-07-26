@@ -104,8 +104,8 @@ Type the `jps` command in your terminal and you should see this output
 
 #### Web Interfaces
 
-* Hadoop 	-->  	[http://localhost:50070]
-* YARN 		--> 	[http://localhost:8088/cluster]
+* Hadoop 	-->  	[http://localhost:50070](http://localhost:50070)
+* YARN 		--> 	[http://localhost:8088/cluster](http://localhost:8088/cluster)
 
 ### Stoping Hadoop
 
