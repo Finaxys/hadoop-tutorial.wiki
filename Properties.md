@@ -1,11 +1,19 @@
+
 It's important to understand what's been done in the [`properties.txt`](https://github.com/Finaxys/hadoop-tutorial/blob/master/properties.txt) file and why the properties are there for. 
 
 Lots of the lines on the file refer to the simulation parameters. The signification of those lines are explained in [this section](Atom-simulation-parameters).
 
 
 
-The rest of the hadoop-tutorial properties are explained just below.
+**The rest of the hadoop-tutorial properties are explained just below:**
 
+* [Simulation output choice](#)
+* [Simulation ????]
+* [Configuration file location for Hadoop and HBase]
+* [HBase options]
+* [Avro storage file location]
+* [Parquet storage file location]
+* [Kafka option]
 
 ### Simulation output choice
 

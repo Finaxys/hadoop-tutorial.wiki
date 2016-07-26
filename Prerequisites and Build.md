@@ -31,7 +31,7 @@ Run this command in the project directory:
 mvn clean compile package
 ```
 
-This will clean the project, build it, executes unit tests and package it.
+This will clean the project, build it, execute unit tests and package it.
 
 
 
