@@ -21,7 +21,7 @@ The application uses the `fr.finaxys.tutorials.utils.avro.AvroInjector` class to
 ### Avro and its Schemas
 
 As you know, Avro relies on its schema-based system and uses JSON format to declare the data structures.  
-Those stuctures are declared in the `avro/` folder at the project root.  
+Those stuctures are declared in the `avro/` folder at the project root: each structure has a dedicated `.avsc` file.  
 
 Then, the application must be able to read the schemas. Here, we use Avro to translate the schemas in auto-generated classes.  
 Those classes are already generated for you and are located in the `src/main/java/fr/finaxys/tutorials/utils/avro/models` folder.  
