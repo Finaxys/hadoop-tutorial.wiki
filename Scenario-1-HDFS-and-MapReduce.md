@@ -156,7 +156,7 @@ stop-dfs.sh
 * Put Atom logs files on HDFS
 	* `$HADOOP_HOME/bin/hdfs dfs -put AtomLogs/* /user/pierre/input/`
 
-#### Small exercice :
+#### Small exercice
 
 * Look through admin interface created files in HDFS
 * Check allocated bloc size
