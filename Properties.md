@@ -17,7 +17,7 @@ Lots of the lines on the file refer to the simulation parameters. The significat
 
 ### Simulation output choice
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | simul.output.file | Boolean value to whether or not enable the local .log file output for the simulation | false |
 | simul.output.kafka | Boolean value to whether or not enable Kafka output for the simulation | false |
@@ -41,7 +41,7 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 ### Simulation ????
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | simul.worker | ???? | 10 |
 | simul.flushRatio | ???? | 1000 |
@@ -50,7 +50,7 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 ### Configuration file location for Hadoop and HBase
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | hadoop.conf.core | The location of the Hadoop's configuration file `core-site.xml` | Not important |
 | hadoop.conf.hdfs | The location of the Hadoop's configuration file `hdfs-site.xml` | Not important |
@@ -60,7 +60,7 @@ The default values are not important because you need to write the path of the f
 
 ### HBase options
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | hbase.autoflush | ??? | false |
 | hbase.stackputs | ??? | 1000 |
@@ -71,7 +71,7 @@ The default values are not important because you need to write the path of the f
 
 ### Avro storage file location
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | dest.hdfs.avro | The default location where Avro format generated files will be stored in HDFS | /avro |
 
@@ -79,14 +79,14 @@ The default values are not important because you need to write the path of the f
 
 ### Parquet storage file location
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | dest.hdfs.parquet | The default location where Parquet format generated files will be stored in HDFS | /parquet |
 
 
 ### Kafka option
 
-| Propertie | Signification | Default value |
+| Property | Signification | Default value |
 |---|---|---|
 | kafka.topic | The name of the Kafka topic where Atom will publish the simulations data and from which any stream processing framework will read | atomTopic |
 | kafka.quorum | ??? | localhost:2181 |
