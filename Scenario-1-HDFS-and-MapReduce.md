@@ -113,13 +113,13 @@ stop-dfs.sh
 
 ### Generate Atom files simulation into AtomLogs/
 
-* Update properties.txt to set your output choice to local file
+* Update `properties.txt` to set your output choice to local file
 	* `simul.output.file=true`
 * You can update log4j2.xml to change output directory and rolling file strategy
 * Run the command (from the project directory) that generates data
 	* `./atom-generate.sh`
 
-#### Copy generated data in HDFS
+### Copy generated data in HDFS
 
 * Create working directories on HDFS
 	* `$HADOOP_HOME/bin/hdfs dfs -mkdir /user/`
