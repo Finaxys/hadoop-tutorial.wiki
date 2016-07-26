@@ -52,4 +52,4 @@ To generate Parquet data from Avro files, run the following command
 $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.tutorials.utils.parquet.AvroParquetConverter
 ```
 
-We use `$HADOOP_HOME/bin/hadoop` to make it look like the command is run from the HDFS root path so the `/avro` data can be found. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
+We use `$HADOOP_HOME/bin/hadoop` so that the command is run from the HDFS root path allowing the `/avro` path to be valid. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
