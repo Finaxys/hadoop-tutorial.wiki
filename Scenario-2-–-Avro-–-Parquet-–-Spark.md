@@ -36,7 +36,7 @@ java -jar ~/.m2/repository/org/apache/avro/avro-tools/1.7.7/avro-tools-1.7.7.jar
 
 The `~/.m2` directory is the default location for the Maven local repository. This is a local folder that is used to store all your project’s dependencies (plugin jars and other files which are downloaded by Maven). When you build a Maven project, all dependency files will be stored in your Maven local repository.
 
-As you can see in the `pom.xml` Maven file, we've included the `avro-tools` dependency to the project, dependency that is used here to generated one java class for each Avro schema.
+As you can see in the `pom.xml` file, we've included the `avro-tools` dependency to the project, dependency that is used here to generated one java class for each Avro schema.
 
 
 # Parquet

@@ -33,3 +33,7 @@
 	- [Avro, Parquet and Spark](Scenario-2-–-Avro-–-Parquet-–-Spark)
 	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3-–-Hbase-–-MapReduce-–-Spark-batch-and-streaming)
 	- [Kafka and Spark streaming](Scenario-4-–-Kafka-and-Spark-streaming)
+
+
+
+## [[Bugs ang Fixes]]
