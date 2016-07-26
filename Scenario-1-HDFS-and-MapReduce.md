@@ -7,8 +7,6 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 	* [Install Hadoop on your machine in pseudodistributed mode](#install-hadoop-on-your-machine-in-pseudodistributed-mode)
 	* [Update `properties.txt`](#update-properties.txt)
 	* [Environment variable for Hadoop](#environment-variable-for-hadoop)
-	* [Setting up Hadoop environment variable](#setting-up-hadoop-environment-variable)
-	* [Adding it to the PATH](#adding-it-to-the-path)
 	* [Check that Hadoop runs](#check-that-hadoop-runs)
 	* [Format HDFS](#format-hdfs)
 	* [Starting Hadoop](#starting-hadoop)
