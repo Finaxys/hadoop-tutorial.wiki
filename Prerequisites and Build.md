@@ -1,4 +1,4 @@
-# Build
+# Prerequisites
 
 Only Maven, Java and ATOM are required to build the project : 
 
@@ -23,7 +23,15 @@ You can download it [here](http://atom.univ-lille1.fr/atom.zip) : unzip the arch
 # sudo keytool -importcert -file cacert.alm.finaxys.com.cer -keystore $JAVA_HOME/jre/lib/security/cacerts -trustcacerts
 ```
 
-# Run
+# Build
+
+Run this command in the project directory:
+
+```
+mvn clean compile package
+```
+
+This will clean the project, build it, executes unit tests and package it.
 
 
 
