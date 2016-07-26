@@ -86,6 +86,22 @@ Otherwise, give the full path to the shell scrips located in the `sbin` folder.
 Example: `/usr/local/Cellar/hadoop/2.6.0/sbin/start-dfs.sh`
 
 
+#### Check that Hadoop is running
+Type the `jps` command in your terminal and you should see this output
+
+```
+> jps
+
+46516 SecondaryNameNode -- This is a HDFS component
+46853 Jps
+17384
+46395 DataNode 			-- This is a HDFS component
+46683 ResourceManager   -- This is a YARN component
+46255 NameNode          -- This is a HDFS component
+46783 NodeManager		-- This is a YARN component
+```
+
+
 #### Stoping Hadoop
 
 ```
