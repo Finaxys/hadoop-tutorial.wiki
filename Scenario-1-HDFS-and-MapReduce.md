@@ -1,11 +1,34 @@
 In this scenario, we will use ATOM to generate log files, manually copy this files in HDFS and then run map reduce jobs on it.
 
 
+**Table of Contents**
+
+* [Prerequisites](#Prerequisites)
+	* [Install Hadoop on your machine in pseudodistributed mode](#install-hadoop-on-your-machine-in-pseudodistributed-mode)
+	* [Update `properties.txt`](#update-`properties.txt`)
+	* [Environment variable for Hadoop](#environment-variable-for-hadoop)
+	* [Setting up Hadoop environment variable](#setting-up-hadoop-environment-variable)
+	* [Adding it to the PATH](#adding-it-to-the-path)
+	* [Check that Hadoop runs](#check-that-hadoop-runs)
+	* [Format HDFS](#format-hdfs)
+	* [Starting Hadoop](#starting-hadoop)
+	* [Check that Hadoop (HDFS and YARN) is running](#check-that-hadoop-(hdfs-and-yarn)-is-running)
+		* [Web Interfaces](#web-interfaces)
+	* [Stoping Hadoop](#stoping-hadoop)
+* [Run Scenario 1 - Hadoop's HDFS and MapReduce](#run-scenario-1---hadoop's-hdfs-and-mapreduce)
+	* [Generate Atom files simulation into `AtomLogs/`](#generate-atom-files-simulation-into-`atomlogs/`)
+	* [Copy generated data in HDFS](#copy-generated-data-in-hdfs)
+		* [Small exercice](#small-exercice)
+	* [Execute MapReduce jobs](#execute-mapreduce-jobs)
+		* [TraceCount](#tracecount)
+		* [AgentPosition](#agentposition)
+
+
 
 # Prerequisites
 
 
-### Install Hadoop on your machine in pseudodistributed mode:
+### Install Hadoop on your machine in pseudodistributed mode
 
 * [Linux](https://hadoop.apache.org/docs/r2.7.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 * [OSX](https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/)
@@ -116,7 +139,7 @@ stop-dfs.sh
 
 # Run Scenario 1 - Hadoop's HDFS and MapReduce
 
-### Generate Atom files simulation into AtomLogs/
+### Generate Atom files simulation into `AtomLogs/`
 
 * Update `properties.txt` to set your output choice to local file
 	* `simul.output.file=true`
@@ -181,6 +204,8 @@ Display result
 ```
 $HADOOP_HOME/bin/hdfs dfs -cat /user/pierre/agentposition/part-r-00000
 ```
+
+
 
 
 
