@@ -26,7 +26,7 @@
 ## [[Hadoop-Tutorial]]
 #### [[Under the Hood]]
 #### Hands On
-* [[Prerequisites]]
+* [[Prerequisites and Build]]
 * [The `properties` text file](properties)
 * Explore the Different Scenarios  
 	- [HDFS and MapReduce](scenario-1-hdfs-and-mapreduce)
