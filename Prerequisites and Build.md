@@ -10,8 +10,8 @@ Only Maven, Java and ATOM are required to build the project :
 ### Include ATOM source files
 
 **Manually**  
-Add atom.jar to the project directory once you've pulled it from github.
-You can download it [here](http://atom.univ-lille1.fr/atom.zip) : unzip the archive and move the atom.jar to the project directory.
+Once you have pulled hadoop-tutorial from Github, manually add the `atom.jar` file at the project root.  
+You can download ATOM [here](http://atom.univ-lille1.fr/atom.zip) : unzip the archive to get access to the `atom.jar` file.
 
 
 **Automatic include** (not working at the moment, use manual method described just above)  
