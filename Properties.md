@@ -7,13 +7,13 @@ Lots of the lines on the file refer to the simulation parameters. The significat
 
 **The rest of the hadoop-tutorial properties are explained just below:**
 
-* [Simulation output choice](#)
-* [Simulation ????]
-* [Configuration file location for Hadoop and HBase]
-* [HBase options]
-* [Avro storage file location]
-* [Parquet storage file location]
-* [Kafka option]
+* [Simulation output choice](#simulation-output-choice)
+* [Simulation ????](#simulation-)
+* [Configuration file location for Hadoop and HBase](#configuration-file-location-for-hadoop-and-hbase)
+* [HBase options](#hbase-options)
+* [Avro storage file location](#avro-storage-file-location)
+* [Parquet storage file location](#parquet-storage-file-location)
+* [Kafka options](#kafka-options)
 
 ### Simulation output choice
 
