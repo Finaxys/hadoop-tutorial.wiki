@@ -13,17 +13,53 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 
 #### Update `properties.txt`
 You need to set up the good path to Hadoop configuration files.  
+
 Here is the properties you need to change:
+
 * hadoop.conf.core : the conf file is core-site.xml
 * hadoop.conf.hdfs : the conf file is hdfs-site.xml
 
 Here is my settings (just an example):
+
 ```
 hadoop.conf.core=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/core-site.xml
 hadoop.conf.hdfs=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
 ```
 
 
+#### Environment variable for Hadoop
+This is not mandatory but it does simplfy things.  
+Just set up an environment variable for your Hadoop installation folder and then add it to your path.
+
+For example, here is mine:
+
+``` bash
+# Setting up Hadoop environment variable
+export HADOOP_HOME="/usr/local/Cellar/hadoop/2.7.2"
+# Adding it to the PATH
+export PATH=$PATH:$HADOOP_HOME/sbin/
+export PATH=$PATH:$HADOOP_HOME/bin/
+```
+
+
+#### Check that Hadoop runs
+
+Type the following command
+
+```
+hadoop version
+```
+
+You should have an output looking like this:
+
+```
+adoop 2.7.2
+Subversion https://git-wip-us.apache.org/repos/asf/hadoop.git -r b165c4fe8a74265c792ce23f546c64604acf0e41
+Compiled by jenkins on 2016-01-26T00:08Z
+Compiled with protoc 2.5.0
+From source with checksum d0fda26633fa762bff87ec759ebe689c
+This command was run using /usr/local/Cellar/hadoop/2.7.2/libexec/share/hadoop/common/hadoop-common-2.7.2.jar
+```
 
 
 ## Run Scenario 1 - Hadoop's HDFS and MapReduce
