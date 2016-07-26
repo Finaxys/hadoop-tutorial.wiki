@@ -4,11 +4,30 @@ In this scenario, we will use ATOM to generate log files, manually copy this fil
 
 ## Prerequisites
 
-For this scenario, you will exclusively need Hadoop installed on your machine:
+
+#### Install Hadoop on your machine:
 
 * [Linux](https://hadoop.apache.org/docs/r2.7.2/hadoop-project-dist/hadoop-common/SingleCluster.html)
 * [OSX](https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/)
 
+
+#### Update `properties.txt`
+You need to set up the good path to Hadoop configuration files.  
+Here is the properties you need to change:
+
+* hadoop.conf.core : the conf file is core-site.xml
+* hadoop.conf.hdfs : the conf file is hdfs-site.xml
+
+Here is my settings (just an example):
+```
+hadoop.conf.core=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/core-site.xml
+hadoop.conf.hdfs=/usr/local/Cellar/hadoop/2.7.2/libexec/etc/hadoop/hdfs-site.xml
+```
+
+
+
+
+## Run Scenario 1 - Hadoop's HDFS and MapReduce
 
 #### Generate Atom files simulation into AtomLogs/
 
