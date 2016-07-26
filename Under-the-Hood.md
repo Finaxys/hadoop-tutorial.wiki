@@ -31,7 +31,7 @@ As you can see, there is four different scenarios depending on which choice you 
 
 #### These four scenarios are covered with more details in the following sections:
 
-* [HDFS and MapReduce](scenario-1-hdfs-and-mapreduce)
+* [HDFS and MapReduce](scenario-1-–-hdfs-and-mapreduce)
 * [Avro, Parquet and Spark](Scenario-2-–-Avro-–-Parquet-–-Spark)
 * [HBase with MapReduce, Spark and Spark streaming](Scenario-3)
 * [Kafka and Spark streaming](Scenario-4)

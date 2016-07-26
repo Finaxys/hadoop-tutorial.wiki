@@ -9,7 +9,7 @@ See the [[Under the Hood]] section to apprehend how the different components and
 * [Understand the `properties.txt` File](properties)
 * Explore the Different Scenarios  
 The following pages describe how each scenario work in details and how to run them on your machine
-	- [HDFS and MapReduce](scenario-1-hdfs-and-mapreduce)
+	- [HDFS and MapReduce](scenario-1-–-hdfs-and-mapreduce)
 	- [Avro, Parquet and Spark](Scenario-2-–-Avro-–-Parquet-–-Spark)
 	- [HBase with MapReduce, Spark and Spark streaming](Scenario-3)
 	- [Kafka and Spark streaming](Scenario-4)
