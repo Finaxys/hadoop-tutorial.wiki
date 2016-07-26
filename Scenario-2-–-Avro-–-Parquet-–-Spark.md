@@ -15,3 +15,22 @@ To enable it, you must update `properties.txt` and set your output choice to Avr
 The data will be stored in HDFS according to the path specified by the parameter `dest.hdfs.avro` (still in the `properties.txt` file). By default, it's set to `/avro`.  
 
 The application uses the `fr.finaxys.tutorials.utils.avro.AvroInjector` class to write data in Avro format.
+
+
+
+### Avro and its Schemas
+
+As you know, Avro relies on its schema-based system and uses JSON format to declare the data structures.  
+Those stuctures are declared in the `avro/` folder at the project root.  
+
+Then, the application must be able to read the schemas. Here, we use Avro to translate the schemas in auto-generated classes.  
+Those classes are already generated for you and are located in the `src/main/java/fr/finaxys/tutorials/utils/avro/models` folder.  
+
+We generated them using the following command
+
+```
+java -jar ~/.m2/repository/org/apache/avro/avro-tools/1.7.7/avro-tools-1.7.7.jar compile schema avro/* src/main/java/
+```
+
+As you can see in the `pom.xml` Maven file, we've included the `avro-tools` dependency to the project, dependency that is used here to generated one java class for each Avro schema.  
+Note that this class generation can automatically be done during the build with Maven.
