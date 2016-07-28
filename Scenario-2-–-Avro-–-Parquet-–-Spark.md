@@ -57,6 +57,11 @@ $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.t
 We use `$HADOOP_HOME/bin/hadoop` so that the command is run from the HDFS root path allowing the `/avro` path to be valid. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
 
 
+Solution : essayer de mettre mapreduce.tar.gz sur HDFS pour que YARN puisse trouver la dépendance MapReduce
+
+exemple
+`hdfs dfs -copyFromLocal /usr/hdp/2.3.2.0-2950/hadoop/mapreduce.tar.gz /hdp/apps/2.3.2.0-2950/mapreduce/`
+
 
 ---
 WHAT IS THIS FOR ???? Is it needed to run the command above ??
