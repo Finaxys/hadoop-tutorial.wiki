@@ -43,9 +43,9 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 | Property | Signification | Default value |
 |---|---|---|
-| simul.worker | ???? | 10 |
-| simul.flushRatio | ???? | 1000 |
-| simul.bufferSize | ???? | 1000 |
+| simul.worker | ATOM ceux qui vont générer els données de façon parralele | 10 |
+| simul.flushRatio | Après combien de messages ATOM envoie les données | 1000 |
+| simul.bufferSize | Combien de temps il garde les données en buffer avant de les flusher | 1000 |
 
 
 ### Configuration file location for Hadoop and HBase
@@ -62,11 +62,11 @@ The default values are not important because you need to write the path of the f
 
 | Property | Signification | Default value |
 |---|---|---|
-| hbase.autoflush | ??? | false |
-| hbase.stackputs | ??? | 1000 |
-| hbase.table | ??? | trace |
-| hbase.cf | ??? | cf |
-| hbase.table.spark.result | ??? | SparkResult |
+| hbase.autoflush | Permet de gérer dans le code l'accumulation de données avant de flusher | false |
+| hbase.stackputs | taille du buffer | 1000 |
+| hbase.table | nom de la table | trace |
+| hbase.cf | cf pour culumn family | cf |
+| hbase.table.spark.result | Nom de la table qui contient le résultat des analyses de Spark (toujours avec le nom de la column family égal à cf) | SparkResult |
 
 
 ### Avro storage file location
