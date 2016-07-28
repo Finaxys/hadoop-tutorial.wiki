@@ -8,7 +8,6 @@ Lots of the lines on the file refer to the simulation parameters. The significat
 **The rest of the hadoop-tutorial properties are explained just below:**
 
 * [Simulation output choice](#simulation-output-choice)
-* [Simulation ????](#simulation-)
 * [Configuration file location for Hadoop and HBase](#configuration-file-location-for-hadoop-and-hbase)
 * [HBase options](#hbase-options)
 * [Avro storage file location](#avro-storage-file-location)
@@ -39,13 +38,6 @@ Questions : à quoi sert les commentés ? on peut les enlever ?
 
 
 
-### Simulation ????
-
-| Property | Signification | Default value |
-|---|---|---|
-| simul.worker | ATOM ceux qui vont générer els données de façon parralele | 10 |
-| simul.flushRatio | Après combien de messages ATOM envoie les données | 1000 |
-| simul.bufferSize | Combien de temps il garde les données en buffer avant de les flusher | 1000 |
 
 
 ### Configuration file location for Hadoop and HBase

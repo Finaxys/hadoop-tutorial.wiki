@@ -2,101 +2,34 @@ In this project, you can control a certain number of the simulation parameters.
 Those parameters are located at the project root, in the `properties.txt` file.
 
 Here is a list of each simulation parameter and its role :
+   
 
-<table>
-    <tr>
-        <th>Parameter's name</th>
-        <th>Parameter's role</th>
-    </tr>
-    <tr>
-        <td>simul.days</td>
-        <td>Number of days in the simulation</td>
-    </tr>
-    <tr>
-        <td>simul.tick.opening</td>
-        <td>Number of Ticks before the beginning of the day</td>
-    </tr>
-    <tr>
-        <td>simul.tick.continuous</td>
-        <td>Number of Ticks during the day</td>
-    </tr>
-    <tr>
-        <td>simul.tick.closing</td>
-        <td>Number of Ticks after the end of the day<</td>
-    </tr>
-    <tr>
-        <td>simul.time.startdate</td>
-        <td>The start date of the simulation</td>
-    </tr>
-    <tr>
-        <td>simul.time.openhour</td>
-        <td>The market's opening hour</td>
-    </tr>
-    <tr>
-        <td>simul.time.closehour</td>
-        <td>The market's closing hour</td>
-    </tr>
-    <tr>
-        <td>simul.agent.cash</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>simul.agent.minprice</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>simul.agent.maxprice</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>simul.agent.minquantity</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>simul.agent.maxquantity</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.orderbooks</td>
-        <td>= DOW30  -  [help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.orderbooks.random</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.agents</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.agents.random</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.marketmaker</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>atom.marketmaker.quantity</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>symbols.orderbooks.DOW30</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>symbols.orderbooks.test</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>symbols.orderbooks.test2</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>symbols.agents.basic</td>
-        <td>[help] Value signification ?</td>
-    </tr>
-    <tr>
-        <td>symbols.agents.test2</td>
-        <td>[help] Value signification ?</td>
-</table>
+
+| Property | Signification | Default value |
+|---|---|---|
+| simul.days | Number of days in the simulation |  |
+| simul.tick.opening | Number of Ticks before the beginning of the day |  |
+| simul.tick.continuous | Number of Ticks during the day |  |
+| simul.tick.closing | Number of Ticks after the end of the day |  |
+| simul.time.startdate | The start date of the simulation |  |
+| simul.time.openhour | The market's opening hour |  |
+| simul.time.closehour | The market's closing hour |  |
+| simul.agent.cash | [help] Value signification ? |  |
+| simul.agent.minprice | [help] Value signification ? |  |
+| simul.agent.maxprice | [help] Value signification ? |  |
+| simul.agent.minquantity | [help] Value signification ? |  |
+| simul.agent.maxquantity | [help] Value signification ? |  |
+| atom.orderbooks | = DOW30  -  [help] Value signification ? |  |
+| atom.orderbooks.random | [help] Value signification ? |  |
+| atom.agents | [help] Value signification ? |  |
+| atom.agents.random | [help] Value signification ? |  |
+| atom.marketmaker | [help] Value signification ? |  |
+| atom.marketmaker.quantity | [help] Value signification ? |  |
+| symbols.orderbooks.DOW30 | [help] Value signification ? |  |
+| symbols.orderbooks.test | [help] Value signification ? |  |
+| symbols.orderbooks.test2 | [help] Value signification ? |  |
+| symbols.agents.basic | [help] Value signification ? |  |
+| symbols.agents.test2 | [help] Value signification ? |  |
+| simul.worker | ATOM ceux qui vont générer els données de façon parralele | 10 |
+| simul.flushRatio | Après combien de messages ATOM envoie les données | 1000 |
+| simul.bufferSize | Combien de temps il garde les données en buffer avant de les flusher | 1000 |
