@@ -82,7 +82,8 @@ The default values are not important because you need to write the path of the f
 |---|---|---|
 | kafka.topic | The name of the Kafka topic where Atom will publish the simulations data and from which any stream processing framework will read | atomTopic |
 | kafka.quorum | ZooKeeper quorum pour Kafka | localhost:2181 |
-| bootstrap.kafka.servers | Machines où il y a des instances de Kafka broker qui tournent | localhost:9092 |
+| bootstrap.kafka.servers | A list of host/port pairs to use for establishing the initial connection to the Kafka cluster | localhost:9092 |
+
 
 
 
