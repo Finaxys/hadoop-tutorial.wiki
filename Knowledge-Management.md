@@ -2,4 +2,4 @@
 
 [[Spark]]
 
-[[HBase]]
+[[HBase KM]]
