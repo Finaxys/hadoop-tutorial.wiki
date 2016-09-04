@@ -1,3 +1,4 @@
+[[Knowledge Management]]
 
 ## Apache HBase Performance Tuning
 Tuning Apache HBase for Performance and Correctness
