@@ -1,5 +1,7 @@
 #Elastic Search
 
+[[Knowledge Management]]
+
 ## Structured Log - Logging Best Practices
 
 [Katar.net - Structured Logging](https://kartar.net/2015/12/structured-logging/)
