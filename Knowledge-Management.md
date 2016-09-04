@@ -1,5 +1,5 @@
 [[Elastic]]
 
-[[Spark]]
+[[Spark KM]]
 
 [[HBase KM]]
