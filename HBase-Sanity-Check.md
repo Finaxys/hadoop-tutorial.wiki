@@ -3,11 +3,10 @@ Voici les sanity check à faire sur le système pour HBase:
 * Verifier que le swap est off (système)
 * Vérifier ulimit (système)
 * Regarder la taille de la JVM pour les regions servers - hbase-env.sh (cible 32Go -server)
-* Aligner les tailles de bloc HFDS et memstore a 256Mo
+* Aligner les tailles de bloc HFDS et memstore a (128 ou 256Mo selon cas)
 * Vérifier l'utilisation du bonne JVM (1.7 patch...)
 * Enlever le yourkit de HBase env (si installer par les dev)
 * Memstore factor a 4 (default 2)
-* Vérifier l'alignement des tailles de bloc HFDS et memstore (128Mo)
 * Desable les major compactions
 * Memstore factor a 4 (default 2)
 * Replica à 3 (default)
