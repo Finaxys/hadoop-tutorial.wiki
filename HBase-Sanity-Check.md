@@ -1,3 +1,5 @@
+Retour [[HBase KM]]
+
 Voici les sanity check à faire sur le système pour HBase:
 
 * Verifier que le swap est off (système)
@@ -22,3 +24,5 @@ http://www.michael-noll.com/blog/2011/04/09/benchmarking-and-stress-testing-an-h
 http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/
 
 http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/
+
+Voir également [[HBase KM]] sur le perf tuning
