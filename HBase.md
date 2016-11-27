@@ -38,8 +38,6 @@ HBase is a distributed column-oriented database built on top of HDFS. HBase is t
 * By default, their version is a timestamp auto-assigned by HBase at the time of the cell insertion
 
 
-
-
 **Four main action in the API**
 * Get --> used to retrieve a row
 * Put --> used to put values in cells
@@ -52,6 +50,31 @@ HBase is a distributed column-oriented database built on top of HDFS. HBase is t
 * RegionServers store multiple regions
 * Tables are distributed on multiple regions in *HFiles*
 
+**Writing Policies**
+
+* Client put request
+* Data written at the end of **write-ahead log** wal which is used for recovering if server crashes.
+* Once the data is written to the WAL, it is placed in the **MemStore**. Then, the put request acknowledgement returns to the client. The MemStore stores updates in memory as **sorted KeyValues**, the same as it would be stored in an HFile. There is one MemStore per column family. The updates are sorted per column family.
+* When the MemStore accumulates enough data, the entire sorted set is written to a new **HFile** in HDFS. 
+HBase uses multiple HFiles per column family, which contain the actual cells, or KeyValue instances.
+
+
+**Delete policy in Hbase**
+
+The Delete command doesn’t delete the value immediately. Instead, it marks the record for deletion. That is, a new  **tombstone** record is written for that value, marking it as deleted. The tombstone is used to indicate that the deleted value should no longer be included in Get or Scan results. 
+Because **HFiles are immutable**, it’s not until a major compaction runs that these tombstone records are reconciled and space is truly recovered from deleted records.
+
+**Compaction Types: Minor and Major Compaction**
+* Minor Compaction
+A minor compaction folds HFiles together, creating a larger HFile from multiple smaller HFiles.
+* Major Compaction 
+When a compaction operates over all HFiles in a column family in a given region, it’s called a major compaction. Upon completion of a major compaction, all HFiles in the column family are merged into a single file.
+
+Major compactions are the only chance HBase has to clean up deleted records. Resolving a delete requires removing both the deleted record and the deletion marker. There’s no guarantee that both the record and marker are in the same HFile. A major compaction is the only time when HBase is guaranteed to have access to both of these entries at the same time.
+
+Every time you perform an operation on a cell, HBase implicitly stores a new version.
+Creating, modifying, and deleting a cell are all treated identically; they’re all new versions. By default, HBase stores only the last three versions: this is configurable per column family.
+When a cell exceeds the maximum number of versions, the extra records are dropped during the next major compaction.
 
 # Understanding With Figures
 
