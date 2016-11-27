@@ -1,6 +1,4 @@
 ## [[Home]]
-
-
 ## [[ATOM Presentation]]
 * [[What is ATOM]]
 * [[Order-driven markets concepts in ATOM]]
@@ -23,7 +21,7 @@
 * [[ZooKeeper]]
 
 
-## [[[Hadoop Frequently Asked Questions](https://github.com/Finaxys/hadoop-tutorial/wiki/Hadoop-Frequently-Asked-Questions) ]]
+## [[Hadoop Frequently Asked Questions]]
 
 
 ## [[Hadoop-Tutorial]]
