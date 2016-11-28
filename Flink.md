@@ -25,6 +25,30 @@ Keep in mind that checkpoints are also what support Flink’s ability to reproce
 
 ## Watermarks
 
-TO CONTINUE 
+When computation is based on event time, how do we know that all events have arrived, and that we can compute and output the result of a window?
+Flink achieves this via watermarks, a mechanism to advance event time. Watermarks are regular records embedded in the stream that, based on event time, inform computations that a certain time has been reached. 
+
+## Flink Consistency Level
+
+Assume that we are simply counting user logins within the last hour. What is the count (the state) if the system experiences a failure?
+
+In stream processing world, people distinguish between three different levels of consistency:
+• At most once:  no correctness guarantees whatsoever the count may be lost after a failure.
+• At least once: At least once, in our setting, means that the counter value may be bigger than but never smaller than the
+correct count. So, our program may over-count (in a failure scenario) but guarantees that it will never under-count.
+• Exactly once: Exactly once means that the system guarantees that the count will be exactly the same as it would be in the failure-free scenario.
+
+Flink is able to provide exactly once guarantees ( Thanks to checkpoiting feature), low-latency processing, and high throughput all at once.
+
+#Savepoints 
+
+It's a feature that enable Flink users to consciously manage versions of state.
+Savepoints are triggered manually by the user (using the Flink command-line tools or the web console) instead of by Flink itself.
+
+
+
+
+
+
 
 
