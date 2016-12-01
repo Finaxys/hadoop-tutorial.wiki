@@ -22,5 +22,7 @@ Rack Awarness  is the act of NOT putting replicated block in the same rak ( a se
 * **what is Hadoop2 Fedaration ?**
 
 * **What is Hadoop 2 High Availability ?**
+
+* **RDD vs DataFrame vs DataSet**
  
  
