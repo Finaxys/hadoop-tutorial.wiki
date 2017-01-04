@@ -44,7 +44,7 @@ This section lists the technologies yet to be implemented and explained in this 
 
 ### [[Bugs and Fixes]]
 
-Found bugs and knowned fixes.
+Found bugs and known fixes.
 
 ### [[Knowledge Management]]
 
