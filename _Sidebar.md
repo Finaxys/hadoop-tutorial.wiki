@@ -13,12 +13,12 @@
     * [[YARN]]
 
 * **Hadoop Ecosystem**
+    - [[ZooKeeper]]
     - [[HBase]]
-    - [[Kafka]]
     - [[Avro]]
     - [[Parquet]]
+    - [[Kafka]]
     - [[Spark]]
-    - [[ZooKeeper]]
     - [[Flink]]
 
 
