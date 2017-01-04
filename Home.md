@@ -1,7 +1,28 @@
-This project purpose is to present how some of the most popular big data technologies work, but most importantly how they work together.
+This project purpose is to present how some of the most popular big data technologies work, but most importantly how they work together.  
+
+This wiki is here to guide you and facilitate your learning.
 
 
-#### General overview of the tutorial:
+
+
+
+### General overview of this wiki:
+
+
+#### [[ATOM Presentation]]
+
+Section that introduces ATOM, the tool we use to generate artificial market data.
+
+
+#### [[Hadoop Presentation]]
+
+This section is here to present the Hadoop core and some of the librairies currently used. On each page, you will find a quick introduction and links to external documentation.
+
+#### [[Hadoop-Tutorial]]
+
+This section presents the project itself and the different scenarios you can play with.
+
+Here is a short explanation :
 
 * We will use [ATOM](What-is-ATOM) (ArTificial Open Market) to generate market data
 	- The dataset on which you'll be working actually simulate a stock exchange and it's major entities (agents, orders, prices, order books, ...)
