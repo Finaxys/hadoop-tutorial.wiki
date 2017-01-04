@@ -6,7 +6,7 @@
 
 
 ## [[Hadoop Presentation]]
-* Hadoop Basics
+* **Hadoop Basics**
     * [[What is Hadoop]]
     * [[MapReduce]]
     * [[HDFS]]
