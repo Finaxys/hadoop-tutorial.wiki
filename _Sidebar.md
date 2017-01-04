@@ -8,11 +8,11 @@
 
 
 ## [[Hadoop Presentation]]
-#### Hadoop Basics
-* [[What is Hadoop]]
-* [[MapReduce]]
-* [[HDFS]]
-* [[YARN]]
+* Hadoop Basics
+    * [[What is Hadoop]]
+    * [[MapReduce]]
+    * [[HDFS]]
+    * [[YARN]]
 
 #### Hadoop Ecosystem
 * [[HBase]]
