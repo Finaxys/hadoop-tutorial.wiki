@@ -37,3 +37,20 @@ Here is a short explanation :
 	* [[Spark]] streaming
 
 
+
+### [[RoadMap]]
+
+This section lists the technologies yet to be implemented and explained in this tutorial.
+
+### [[Bugs and Fixes]]
+
+Found bugs and knowned fixes.
+
+### [[Knowledge Management]]
+
+Continuous reading and learning about different topics (blog posts, videos, ...).
+
+
+### [[Finaxys R&D Projects]]
+
+List of all current and past Finaxys R&D projects in Big Data.
