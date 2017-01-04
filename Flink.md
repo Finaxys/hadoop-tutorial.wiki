@@ -1,4 +1,4 @@
-Flink is an open source platform for distributed stream and batch data proccessing.  
+Flink is an open source platform for distributed stream and batch data processing.  
 
 It is a stream processor at its core and perform batch processing by grouping streamed data into batch data.
 
