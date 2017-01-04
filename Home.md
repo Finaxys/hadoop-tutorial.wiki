@@ -6,19 +6,19 @@ This wiki is here to guide you and facilitate your learning.
 
 
 
-### General overview of this wiki:
+## General overview of this wiki:
 
 
-#### [[ATOM Presentation]]
+### [[ATOM Presentation]]
 
 Section that introduces ATOM, the tool we use to generate artificial market data.
 
 
-#### [[Hadoop Presentation]]
+### [[Hadoop Presentation]]
 
 This section is here to present the Hadoop core and some of the librairies currently used. On each page, you will find a quick introduction and links to external documentation.
 
-#### [[Hadoop-Tutorial]]
+### [[Hadoop-Tutorial]]
 
 This section presents the project itself and the different scenarios you can play with.
 
@@ -37,11 +37,3 @@ Here is a short explanation :
 	* [[Spark]] streaming
 
 
-Our goal here is to allow beginners to quickly apprehend the tutorial and all its components, so they really understand the interactions between them.
-
-
-#### It is with this goal in mind that we structured this wiki as follows:
-
-* The first section, [[Hadoop Presentation]], is a theoretical one and its purpose is to briefly introduce the Hadoop ecosystem to you.  
-If you already are familiar with one or more of this tools, feel free to skip those pages. But if you're not, we highly encourage you to reed them.
-* The next section, [[Hadoop-Tutorial]], is dedicated to explain in details this tutorial (especially its internal operating) and guide you through running it and experimenting with it.
