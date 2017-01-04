@@ -12,17 +12,17 @@
     * [[HDFS]]
     * [[YARN]]
 
-#### Hadoop Ecosystem
-* [[HBase]]
-* [[Kafka]]
-* [[Avro]]
-* [[Parquet]]
-* [[Spark]]
-* [[ZooKeeper]]
-* [[Flink]]
+* **Hadoop Ecosystem**
+    - [[HBase]]
+    - [[Kafka]]
+    - [[Avro]]
+    - [[Parquet]]
+    - [[Spark]]
+    - [[ZooKeeper]]
+    - [[Flink]]
 
 
-## [[Hadoop Frequently Asked Questions]]
+* **[[Hadoop Frequently Asked Questions]]**
 
 
 ## [[Hadoop-Tutorial]]
