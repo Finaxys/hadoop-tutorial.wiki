@@ -52,6 +52,25 @@ To generate Parquet data from Avro files, run the following command [ERROR see t
 $HADOOP_HOME/bin/hadoop jar target/hadoop-tutorial-0.2-SNAPSHOT.jar fr.finaxys.tutorials.utils.parquet.AvroParquetConverter
 ```
 
+If you get this bug : Exception in thread "main" java.lang.SecurityException: Invalid signature file digest for Manifest main attributes
+
+You can add this configuration in pom.xml 
+
+ `<configuration>`
+   `  <filters>`
+         `<filter>`
+             `<artifact>*:*</artifact>`
+             `<excludes>`
+                `<exclude>META-INF/*.SF</exclude>`
+                `<exclude>META-INF/*.DSA</exclude>`
+                 `<exclude>META-INF/*.RSA</exclude>`
+             `</excludes>`
+         `</filter>`
+     `</filters>`
+     `<!-- Additional configuration. -->`
+ `</configuration>`
+
+
 
 
 We use `$HADOOP_HOME/bin/hadoop` so that the command is run from the HDFS root path allowing the `/avro` path to be valid. Othewise, it will look at `/avro` in the local filesystem and throw an exception.
