@@ -11,10 +11,10 @@ Le site Apache Hadoop est une excellente source d’informations sur la platefor
 Les sites et blogs des distributions Hadoop Hortonworks et Cloudera contiennent également nombreuses informations essentielles.
 
 Pour ce tutorial, nous travaillons avec les versions suivantes :
-●	HDFS & YARN : 2.7.1
-●	HBase : 1.1.1
-●	Hive : 1.2.1
-●	Spark : 1.3.1
+* HDFS & YARN : 2.7.1
+* HBase : 1.1.1
+* Hive : 1.2.1
+* Spark : 1.3.1
 
 Vidéos et tutoriaux complémentaires à la formation :
 
@@ -64,15 +64,15 @@ Vérifiez que les variables d’environnement $HADOOP_HOME et $JAVA_HOME sont co
 Vous pouvez suivre le tutorial sur le site d’Hadoop : Setting up a Single Node Cluster.
 
 Vérifier que le cluster est opérationnel en jouant avec le shell hdfs :
-●	Copier des fichiers sur le système de fichier et réalisez les actions suivantes : 
-o	Créer un répertoire $> bin/hdfs dfs –mkdir …
-o	Placer des fichiers sur hdfs $> bin/hdfs dfs –put …
-o	Chercher les fichiers
-o	Déplacer les fichiers
-o	Regarder la taille d’un dossier
-o	Rapatrier des fichiers d’hdfs en local $> bin/hdfs dfs –get …
-o	Supprimer des fichiers $> bin/hdfs dfs –rm …
-o	Etc...
+* Copier des fichiers sur le système de fichier et réalisez les actions suivantes : 
+** Créer un répertoire $> bin/hdfs dfs –mkdir …
+** Placer des fichiers sur hdfs $> bin/hdfs dfs –put …
+** Chercher les fichiers
+** Déplacer les fichiers
+** Regarder la taille d’un dossier
+** Rapatrier des fichiers d’hdfs en local $> bin/hdfs dfs –get …
+** Supprimer des fichiers $> bin/hdfs dfs –rm …
+** Etc...
 
 Commandes à retenir :
  
@@ -98,9 +98,9 @@ Extensions du Hand’s on #1
 Paramétrages et fonctionnements d’Hadoop
 
 Parcourir l'ensemble des fichiers de paramétrages et identifier les paramètres suivants : nombre de réplications, etc..
-●	core-site.xml
-●	yarn-site.xml
-●	hdfs-site.xml
+* core-site.xml
+* yarn-site.xml
+* hdfs-site.xml
 http://fr.hortonworks.com/blog/hdfs-metadata-directories-explained/
 
 Stratégie de reprise suite à la perte d un nœud
@@ -108,10 +108,10 @@ http://blog.cloudera.com/blog/2015/02/understanding-hdfs-recovery-processes-part
 http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/
 
 Comprendre l’architecture sous-jacente d’HDFS
-●	NameNode et DataNode
-●	Réplication et Résilience
-●	Data blocks
-●	Stratégie d’écriture et de reprise suite à la perte d’un nœud (voir ci dessous)
+* NameNode et DataNode
+* Réplication et Résilience
+* Data blocks
+* Stratégie d’écriture et de reprise suite à la perte d’un nœud (voir ci dessous)
 
 Comprendre le fonctionnement des check points d’Hadoop au travers de l'« edit log » : 
 http://blog.cloudera.com/blog/2014/03/a-guide-to-checkpointing-in-hadoop/http://blog.cloudera.com/blog/2014/03/a-guide-to-checkpointing-in-hadoop/
