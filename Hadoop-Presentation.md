@@ -1,3 +1,6 @@
+## [[Hadoop Starter Kit]]
+* Petit Kit de démarrage sur Hadoop 
+
 ## Hadoop Basics
 * [[What is Hadoop]]
 * [[MapReduce]]
