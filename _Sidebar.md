@@ -25,7 +25,7 @@
 * **[[Hadoop Frequently Asked Questions]]**
 
 
-## [[Hadoop-Tutorial]]
+## [[Finaxys Hadoop Tutorial]]
 * **[[Under the Hood]]**
 * **Hands On**
     - [[Prerequisites and Build]]
