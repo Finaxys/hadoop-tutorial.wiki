@@ -18,7 +18,7 @@ Section that introduces ATOM, the tool we use to generate artificial market data
 
 This section is here to present the Hadoop core and some of the librairies currently used. On each page, you will find a quick introduction and links to external documentation.
 
-### [[Hadoop-Tutorial]]
+### [[Finaxys-Hadoop-Tutorial]]
 
 This section presents the project itself and the different scenarios you can play with.
 
