@@ -101,6 +101,7 @@ Parcourir l'ensemble des fichiers de paramétrages et identifier les paramètres
 * core-site.xml
 * yarn-site.xml
 * hdfs-site.xml
+
 http://fr.hortonworks.com/blog/hdfs-metadata-directories-explained/
 
 Stratégie de reprise suite à la perte d un nœud
