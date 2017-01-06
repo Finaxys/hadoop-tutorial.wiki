@@ -104,8 +104,10 @@ Parcourir l'ensemble des fichiers de paramétrages et identifier les paramètres
 http://fr.hortonworks.com/blog/hdfs-metadata-directories-explained/
 
 Stratégie de reprise suite à la perte d un nœud
-http://blog.cloudera.com/blog/2015/02/understanding-hdfs-recovery-processes-part-1/http://blog.cloudera.com/blog/2015/02/understanding-hdfs-recovery-processes-part-1/
-http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/
+http://blog.cloudera.com/blog/2015/02/understanding-hdfs-recovery-processes-part-1/
+http://blog.cloudera.com/blog/2015/02/understanding-hdfs-recovery-processes-part-1/
+http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/
+http://blog.cloudera.com/blog/2015/03/understanding-hdfs-recovery-processes-part-2/
 
 Comprendre l’architecture sous-jacente d’HDFS
 * NameNode et DataNode
