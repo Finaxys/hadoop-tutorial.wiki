@@ -13,5 +13,3 @@ Run the [fr.finaxys.tutorials.utils.spark.batch.HBaseSparkRequester](https://git
 
 **Spark streaming job**  
 Run the [fr.finaxys.tutorials.utils.spark.streaming.HBaseStreamingRequester](https://github.com/Finaxys/hadoop-tutorial/blob/master/src/main/java/fr/finaxys/tutorials/utils/spark/streaming/HBaseStreamingRequester.java) class.
-
-
