@@ -1,12 +1,4 @@
-This project purpose is to present how some of the most popular big data technologies work, but most importantly how they work together.  
-
-This wiki is here to guide you and facilitate your learning.
-
-
-
-
-
-## General overview of this wiki:
+## Finaxys Hadoop Tutorial Wiki:
 
 
 ### [[ATOM Presentation]]
