@@ -18,15 +18,24 @@
 
 ### OLAP
 * Kylin
+* Druid
 
 ### Integration
 * Gobblin
+
+### Distributed streaming
+Apache geode
+Akka stream
 
 ### SQL on hadoop
 * HAWQ
 * Phoenix
 * Impala
 * Presto
+
+### Notebooks & Datascience
+* Jupyter
+* Zeppelin
 
 ### Data Governance
 * atlas
