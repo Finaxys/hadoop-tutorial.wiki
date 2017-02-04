@@ -21,3 +21,18 @@
 
 ### Integration
 * Gobblin
+
+### SQL on hadoop
+* HAWQ
+* Phoenix
+* Impala
+* Presto
+
+### Data Governance
+* atlas
+* navigator
+* collibra
+
+### DataViz & Agile Bi
+* zoomdata
+
