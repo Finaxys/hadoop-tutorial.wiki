@@ -50,6 +50,7 @@
 * Apache geode
 * Apache Ignite
 * Akka stream
+* Apache Gearpump
 
 ### SQL on hadoop
 * HAWQ
@@ -77,4 +78,7 @@
 * Zoomdata
 
 ### DataWrangling
-* Trifacta
+* Trifecta
+
+### Data Lake Management
+* Kylo
