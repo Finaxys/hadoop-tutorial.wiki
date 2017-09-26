@@ -64,6 +64,12 @@
 * Cassandra
 * StreamSets
 * Heron
+* Apache Arrow
+
+### NoSQL
+* Cassandra
+* Couchbase
+* MongoDB
 
 ### Notebooks & Datascience
 * Jupyter
