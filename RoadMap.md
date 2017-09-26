@@ -20,11 +20,10 @@
 * KSQL
 
 ### Comparaison HortonWorks DataFlow / Confluent.io platform
-* Comparaison HDF / Confluent 
-** Schema Registry
-** Intégration Stream Processing
-** Administration
-** Features Matrix
+* Schema Registry
+* Intégration Stream Processing
+* Administration
+* Features Matrix
 
 ### Comparaison Kafka Stream / Flink
 * Table
