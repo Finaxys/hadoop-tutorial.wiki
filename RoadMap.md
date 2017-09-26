@@ -1,5 +1,8 @@
 ## Components and Libraries to Implement and assess in Hadoop Tutorial
 
+### Global
+* Implement Kappa architecture use cases with Kafka
+
 ### Kafka
 * Kafka Stream (0.10)
 * Kafka Connect (0.9)
