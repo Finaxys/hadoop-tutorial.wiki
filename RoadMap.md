@@ -1,20 +1,41 @@
-## Components and Libraries to Implement in Hadoop Tutorial
+## Components and Libraries to Implement and assess in Hadoop Tutorial
 
 ### Kafka
 * Kafka Stream (0.10)
 * Kafka Connect (0.9)
+* KTable
 * Kafka Security
 
-### Confluent.io
-* Schema registry
+### Flink
+* DataStream / DataSet
+* CEP
+* Table
 
 ### Apache Beam
 * on Flink
 * on Spark
 
+### Confluent.io
+* Schema registry
+* KSQL
+
+### Comparaison HortonWorks DataFlow / Confluent.io platform
+* Comparaison HDF / Confluent 
+** Schema Registry
+** Intégration Stream Processing
+** Administration
+** Features Matrix
+
+### Comparaison Kafka Stream / Flink
+* Table
+* Stream
+* SQL
+
 ### Graph
 * Gelly (Flink)
 * GraphX (Spark)
+
+--- A choisir par la communauté
 
 ### OLAP
 * Kylin
@@ -24,26 +45,34 @@
 * Gobblin
 
 ### Distributed streaming
-Apache geode
-Akka stream
+* Apache geode
+* Apache Ignite
+* Akka stream
 
 ### SQL on hadoop
 * HAWQ
 * Phoenix
 * Impala
+* Drill
 * Presto
+
+### Others
+* Kudu
+* Cassandra
+* StreamSets
+* Heron
 
 ### Notebooks & Datascience
 * Jupyter
 * Zeppelin
 
 ### Data Governance
-* atlas
-* navigator
-* collibra
+* Atlas
+* Navigator
+* Collibra
 
 ### DataViz & Agile Bi
-* zoomdata
+* Zoomdata
 
 ### DataWrangling
-* trifacta
+* Trifacta
